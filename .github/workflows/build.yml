@@ -19,287 +19,2579 @@ jobs:
 
       - name: Create project files
         run: |
-          base64 -d <<'END' | tar -xJ
-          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
-          AgAAAAAEWVo=
-          END
+          mkdir -p "app"
+          cat > "app/build.gradle" <<'EOF_FILE'
+          plugins { id 'com.android.application' version '8.5.2' }
+
+          android {
+              namespace 'ir.khoshdast.launcher'
+              compileSdk 34
+              defaultConfig {
+                  applicationId 'ir.khoshdast.launcher'
+                  minSdk 24
+                  targetSdk 34
+                  versionCode 3
+                  versionName '3.0'
+              }
+              signingConfigs {
+                  debug {
+                      storeFile rootProject.file('app.keystore')
+                      storePassword 'android'
+                      keyAlias 'key'
+                      keyPassword 'android'
+                  }
+              }
+              compileOptions {
+                  sourceCompatibility JavaVersion.VERSION_17
+                  targetCompatibility JavaVersion.VERSION_17
+              }
+          }
+          EOF_FILE
+          mkdir -p "app/src/main"
+          cat > "app/src/main/AndroidManifest.xml" <<'EOF_FILE'
+          <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+              <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+              <uses-permission android:name="android.permission.EXPAND_STATUS_BAR" />
+              <uses-permission android:name="com.android.alarm.permission.SET_ALARM" />
+              <uses-permission android:name="android.permission.INTERNET" />
+              <uses-permission android:name="android.permission.READ_CONTACTS" />
+              <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+              <queries>
+                  <intent>
+                      <action android:name="android.intent.action.MAIN" />
+                      <category android:name="android.intent.category.LAUNCHER" />
+                  </intent>
+                  <intent>
+                      <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                  </intent>
+                  <intent>
+                      <action android:name="org.adw.launcher.THEMES" />
+                  </intent>
+                  <intent>
+                      <action android:name="com.novalauncher.THEME" />
+                  </intent>
+              </queries>
+              <application
+                  android:label="لانچر خوش‌دست"
+                  android:icon="@drawable/icon"
+                  android:supportsRtl="true"
+                  android:theme="@style/Home">
+                  <activity
+                      android:name=".MainActivity"
+                      android:exported="true"
+                      android:launchMode="singleTask"
+                      android:stateNotNeeded="true"
+                      android:windowSoftInputMode="adjustResize|stateHidden">
+                      <intent-filter>
+                          <action android:name="android.intent.action.MAIN" />
+                          <category android:name="android.intent.category.HOME" />
+                          <category android:name="android.intent.category.DEFAULT" />
+                          <category android:name="android.intent.category.LAUNCHER" />
+                      </intent-filter>
+                  </activity>
+                  <service
+                      android:name=".Badges"
+                      android:label="نشان اعلان لانچر"
+                      android:exported="true"
+                      android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+                      <intent-filter>
+                          <action android:name="android.service.notification.NotificationListenerService" />
+                      </intent-filter>
+                  </service>
+                  <service
+                      android:name=".LockService"
+                      android:label="قفل صفحه با دو ضربه"
+                      android:exported="true"
+                      android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+                      <intent-filter>
+                          <action android:name="android.accessibilityservice.AccessibilityService" />
+                      </intent-filter>
+                      <meta-data
+                          android:name="android.accessibilityservice"
+                          android:resource="@xml/lock" />
+                  </service>
+              </application>
+          </manifest>
+          EOF_FILE
+          mkdir -p "app/src/main/java/ir/khoshdast/launcher"
+          cat > "app/src/main/java/ir/khoshdast/launcher/Apps.java" <<'EOF_FILE'
+          package ir.khoshdast.launcher;
+
+          import android.content.ComponentName;
+          import android.content.Context;
+          import android.content.Intent;
+          import android.content.SharedPreferences;
+          import android.content.pm.PackageManager;
+          import android.content.pm.ResolveInfo;
+          import android.content.res.AssetManager;
+          import android.content.res.Resources;
+          import android.graphics.drawable.Drawable;
+
+          import org.xmlpull.v1.XmlPullParser;
+          import org.xmlpull.v1.XmlPullParserFactory;
+
+          import java.io.InputStream;
+          import java.text.Collator;
+          import java.util.ArrayList;
+          import java.util.Collections;
+          import java.util.HashMap;
+          import java.util.List;
+          import java.util.Locale;
+          import java.util.Map;
+
+          // Installed apps and icon packs
+          final class Apps {
+
+              static final class App {
+                  String id, pkg, label, original;
+                  Drawable icon;
+                  Intent intent;
+                  long installed;
+              }
+
+              final List<App> all = new ArrayList<>();
+              private final Map<String, App> byId = new HashMap<>();
+              private final Map<String, String> packIcons = new HashMap<>();
+              private String loadedPack = "";
+              private Resources packResources;
+
+              App find(String id) {
+                  return byId.get(id);
+              }
+
+              void load(Context c, SharedPreferences prefs) {
+                  PackageManager pm = c.getPackageManager();
+                  loadPack(c, prefs.getString("pack", ""));
+                  Intent main = new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER);
+                  all.clear();
+                  byId.clear();
+                  for (ResolveInfo info : pm.queryIntentActivities(main, 0)) {
+                      String pkg = info.activityInfo.packageName;
+                      if (pkg.equals(c.getPackageName())) continue;
+                      ComponentName component = new ComponentName(pkg, info.activityInfo.name);
+                      App app = new App();
+                      app.pkg = pkg;
+                      app.id = component.flattenToString();
+                      app.original = info.loadLabel(pm).toString();
+                      app.label = prefs.getString("name:" + app.id, app.original);
+                      app.icon = packIcon(c, component);
+                      if (app.icon == null) app.icon = info.loadIcon(pm);
+                      try {
+                          app.installed = pm.getPackageInfo(pkg, 0).firstInstallTime;
+                      } catch (PackageManager.NameNotFoundException e) {
+                          app.installed = 0;
+                      }
+                      app.intent = new Intent(main)
+                              .setComponent(component)
+                              .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK
+                                      | Intent.FLAG_ACTIVITY_RESET_TASK_IF_NEEDED);
+                      all.add(app);
+                      byId.put(app.id, app);
+                  }
+                  Collator collator = Collator.getInstance(new Locale("fa"));
+                  Collections.sort(all, (a, b) -> collator.compare(a.label, b.label));
+              }
+
+              // Returns {names, package names} of installed icon packs
+              static List<String[]> packs(Context c) {
+                  PackageManager pm = c.getPackageManager();
+                  Map<String, String> found = new HashMap<>();
+                  for (String action : new String[]{"org.adw.launcher.THEMES", "com.novalauncher.THEME"}) {
+                      for (ResolveInfo info : pm.queryIntentActivities(new Intent(action), 0)) {
+                          found.put(info.activityInfo.packageName, info.loadLabel(pm).toString());
+                      }
+                  }
+                  List<String[]> result = new ArrayList<>();
+                  for (Map.Entry<String, String> e : found.entrySet()) {
+                      result.add(new String[]{e.getValue(), e.getKey()});
+                  }
+                  return result;
+              }
+
+              private void loadPack(Context c, String pack) {
+                  if (pack.equals(loadedPack)) return;
+                  loadedPack = pack;
+                  packIcons.clear();
+                  packResources = null;
+                  if (pack.isEmpty()) return;
+                  try {
+                      packResources = c.getPackageManager().getResourcesForApplication(pack);
+                      XmlPullParser parser;
+                      InputStream stream = null;
+                      int xml = packResources.getIdentifier("appfilter", "xml", pack);
+                      if (xml != 0) {
+                          parser = packResources.getXml(xml);
+                      } else {
+                          AssetManager assets = packResources.getAssets();
+                          stream = assets.open("appfilter.xml");
+                          parser = XmlPullParserFactory.newInstance().newPullParser();
+                          parser.setInput(stream, "UTF-8");
+                      }
+                      int event;
+                      while ((event = parser.next()) != XmlPullParser.END_DOCUMENT) {
+                          if (event != XmlPullParser.START_TAG || !"item".equals(parser.getName())) continue;
+                          String component = parser.getAttributeValue(null, "component");
+                          String drawable = parser.getAttributeValue(null, "drawable");
+                          if (component != null && drawable != null) packIcons.put(component, drawable);
+                      }
+                      if (stream != null) stream.close();
+                  } catch (Exception e) {
+                      packIcons.clear();
+                  }
+              }
+
+              private Drawable packIcon(Context c, ComponentName component) {
+                  if (packResources == null) return null;
+                  String name = packIcons.get("ComponentInfo{" + component.getPackageName()
+                          + "/" + component.getClassName() + "}");
+                  if (name == null) return null;
+                  int id = packResources.getIdentifier(name, "drawable", loadedPack);
+                  if (id == 0) return null;
+                  try {
+                      return packResources.getDrawable(id, null);
+                  } catch (Resources.NotFoundException e) {
+                      return null;
+                  }
+              }
+          }
+          EOF_FILE
+          mkdir -p "app/src/main/java/ir/khoshdast/launcher"
+          cat > "app/src/main/java/ir/khoshdast/launcher/Badges.java" <<'EOF_FILE'
+          package ir.khoshdast.launcher;
+
+          import android.app.Notification;
+          import android.service.notification.NotificationListenerService;
+          import android.service.notification.StatusBarNotification;
+
+          import java.util.HashMap;
+          import java.util.Map;
+
+          // Counts notifications per app for the badges; nothing is stored or sent
+          public class Badges extends NotificationListenerService {
+
+              static final Map<String, Integer> counts = new HashMap<>();
+              static Runnable changed;
+
+              @Override
+              public void onListenerConnected() {
+                  update();
+              }
+
+              @Override
+              public void onListenerDisconnected() {
+                  counts.clear();
+                  if (changed != null) changed.run();
+              }
+
+              @Override
+              public void onNotificationPosted(StatusBarNotification n) {
+                  update();
+              }
+
+              @Override
+              public void onNotificationRemoved(StatusBarNotification n) {
+                  update();
+              }
+
+              private void update() {
+                  counts.clear();
+                  try {
+                      for (StatusBarNotification n : getActiveNotifications()) {
+                          int flags = n.getNotification().flags;
+                          if (!n.isClearable() || (flags & Notification.FLAG_GROUP_SUMMARY) != 0) continue;
+                          Integer old = counts.get(n.getPackageName());
+                          counts.put(n.getPackageName(), old == null ? 1 : old + 1);
+                      }
+                  } catch (RuntimeException e) {
+                      return;
+                  }
+                  if (changed != null) changed.run();
+              }
+          }
+          EOF_FILE
+          mkdir -p "app/src/main/java/ir/khoshdast/launcher"
+          cat > "app/src/main/java/ir/khoshdast/launcher/Calc.java" <<'EOF_FILE'
+          package ir.khoshdast.launcher;
+
+          import java.math.BigDecimal;
+          import java.math.MathContext;
+
+          // Small calculator for the search box: + - * / % ^ and parentheses
+          final class Calc {
+
+              private final String text;
+              private int pos;
+
+              private Calc(String text) {
+                  this.text = text;
+              }
+
+              // Returns null when the input is not a calculation
+              static String solve(String input) {
+                  StringBuilder clean = new StringBuilder();
+                  for (char c : input.toCharArray()) {
+                      if (c >= '۰' && c <= '۹') c = (char) ('0' + c - '۰');
+                      else if (c >= '٠' && c <= '٩') c = (char) ('0' + c - '٠');
+                      else if (c == '×') c = '*';
+                      else if (c == '÷') c = '/';
+                      else if (c == '٫') c = '.';
+                      if (c != ' ' && c != ',' && c != '٬') clean.append(c);
+                  }
+                  String s = clean.toString();
+                  if (!s.matches("[0-9.+\\-*/%^()]+") || !s.matches(".*[0-9)][+\\-*/%^].*")) return null;
+                  try {
+                      Calc calc = new Calc(s);
+                      double value = calc.sum();
+                      if (calc.pos != s.length() || Double.isNaN(value) || Double.isInfinite(value)) {
+                          return null;
+                      }
+                      if (value == 0) return "0";
+                      return new BigDecimal(value).round(new MathContext(12))
+                              .stripTrailingZeros().toPlainString();
+                  } catch (RuntimeException e) {
+                      return null;
+                  }
+              }
+
+              private boolean eat(char c) {
+                  if (pos < text.length() && text.charAt(pos) == c) {
+                      pos++;
+                      return true;
+                  }
+                  return false;
+              }
+
+              private double sum() {
+                  double v = product();
+                  while (true) {
+                      if (eat('+')) v += product();
+                      else if (eat('-')) v -= product();
+                      else return v;
+                  }
+              }
+
+              private double product() {
+                  double v = signed();
+                  while (true) {
+                      if (eat('*')) v *= signed();
+                      else if (eat('/')) v /= signed();
+                      else if (eat('%')) v %= signed();
+                      else return v;
+                  }
+              }
+
+              private double signed() {
+                  if (eat('-')) return -signed();
+                  if (eat('+')) return signed();
+                  double v = atom();
+                  if (eat('^')) v = Math.pow(v, signed());
+                  return v;
+              }
+
+              private double atom() {
+                  if (eat('(')) {
+                      double v = sum();
+                      if (!eat(')')) throw new IllegalArgumentException();
+                      return v;
+                  }
+                  int start = pos;
+                  while (pos < text.length() && "0123456789.".indexOf(text.charAt(pos)) >= 0) pos++;
+                  return Double.parseDouble(text.substring(start, pos));
+              }
+          }
+          EOF_FILE
+          mkdir -p "app/src/main/java/ir/khoshdast/launcher"
+          cat > "app/src/main/java/ir/khoshdast/launcher/Grid.java" <<'EOF_FILE'
+          package ir.khoshdast.launcher;
+
+          import java.util.ArrayList;
+          import java.util.List;
+
+          // Positions of everything on the home pages (no Android code, so it can be tested)
+          final class Grid {
+
+              static final int APP = 0, FOLDER = 1, WIDGET = 2;
+
+              static final class Item {
+                  int type, page, x, y, w = 1, h = 1, widgetId;
+                  String ref = "";                 // app id, or folder name
+                  final List<String> apps = new ArrayList<>();
+
+                  static Item app(String id) {
+                      Item item = new Item();
+                      item.ref = id;
+                      return item;
+                  }
+              }
+
+              int cols, rows;
+              final List<Item> items = new ArrayList<>();
+
+              Grid(int cols, int rows) {
+                  this.cols = cols;
+                  this.rows = rows;
+              }
+
+              Item at(int page, int x, int y, Item ignore) {
+                  for (Item i : items) {
+                      if (i != ignore && i.page == page
+                              && x >= i.x && x < i.x + i.w && y >= i.y && y < i.y + i.h) return i;
+                  }
+                  return null;
+              }
+
+              boolean free(int page, int x, int y, int w, int h, Item ignore) {
+                  if (x < 0 || y < 0 || x + w > cols || y + h > rows) return false;
+                  for (int a = x; a < x + w; a++) {
+                      for (int b = y; b < y + h; b++) {
+                          if (at(page, a, b, ignore) != null) return false;
+                      }
+                  }
+                  return true;
+              }
+
+              // Puts the item on the first empty spot, starting at the given page
+              void add(Item item, int from) {
+                  item.w = Math.max(1, Math.min(item.w, cols));
+                  item.h = Math.max(1, Math.min(item.h, rows));
+                  items.remove(item);
+                  for (int page = from; ; page++) {
+                      for (int y = 0; y + item.h <= rows; y++) {
+                          for (int x = 0; x + item.w <= cols; x++) {
+                              if (free(page, x, y, item.w, item.h, null)) {
+                                  item.page = page;
+                                  item.x = x;
+                                  item.y = y;
+                                  items.add(item);
+                                  return;
+                              }
+                          }
+                      }
+                  }
+              }
+
+              boolean move(Item item, int page, int x, int y) {
+                  x = Math.max(0, Math.min(x, cols - item.w));
+                  y = Math.max(0, Math.min(y, rows - item.h));
+                  if (!free(page, x, y, item.w, item.h, item)) return false;
+                  item.page = page;
+                  item.x = x;
+                  item.y = y;
+                  if (!items.contains(item)) items.add(item);
+                  return true;
+              }
+
+              boolean resize(Item item, int dw, int dh) {
+                  int w = item.w + dw, h = item.h + dh;
+                  if (w < 1 || h < 1 || !free(item.page, item.x, item.y, w, h, item)) return false;
+                  item.w = w;
+                  item.h = h;
+                  return true;
+              }
+
+              // Dropping an app on another app or a folder groups them
+              boolean merge(Item target, String appId, String folderName) {
+                  if (target.type == WIDGET) return false;
+                  if (target.type == APP) {
+                      if (target.ref.equals(appId)) return false;
+                      target.type = FOLDER;
+                      target.apps.add(target.ref);
+                      target.ref = folderName;
+                  }
+                  if (!target.apps.contains(appId)) target.apps.add(appId);
+                  return true;
+              }
+
+              void removeFromFolder(Item folder, String appId) {
+                  folder.apps.remove(appId);
+                  if (folder.apps.size() == 1) {
+                      folder.type = APP;
+                      folder.ref = folder.apps.remove(0);
+                  } else if (folder.apps.isEmpty()) {
+                      items.remove(folder);
+                  }
+              }
+
+              int pages() {
+                  int last = 0;
+                  for (Item i : items) last = Math.max(last, i.page);
+                  return last + 1;
+              }
+
+              // After the grid size changes, move whatever no longer fits
+              void resizeGrid(int newCols, int newRows) {
+                  cols = newCols;
+                  rows = newRows;
+                  List<Item> old = new ArrayList<>(items);
+                  items.clear();
+                  List<Item> moved = new ArrayList<>();
+                  for (Item i : old) {
+                      if (free(i.page, i.x, i.y, i.w, i.h, null)) items.add(i);
+                      else moved.add(i);
+                  }
+                  for (Item i : moved) add(i, i.page);
+              }
+          }
+          EOF_FILE
+          mkdir -p "app/src/main/java/ir/khoshdast/launcher"
+          cat > "app/src/main/java/ir/khoshdast/launcher/LockService.java" <<'EOF_FILE'
+          package ir.khoshdast.launcher;
+
+          import android.accessibilityservice.AccessibilityService;
+          import android.content.Intent;
+          import android.view.accessibility.AccessibilityEvent;
+
+          // Only used to turn the screen off; it cannot read screen content
+          public class LockService extends AccessibilityService {
+
+              private static LockService running;
+
+              static boolean lock() {
+                  return running != null
+                          && running.performGlobalAction(AccessibilityService.GLOBAL_ACTION_LOCK_SCREEN);
+              }
+
+              @Override
+              protected void onServiceConnected() {
+                  running = this;
+              }
+
+              @Override
+              public boolean onUnbind(Intent intent) {
+                  running = null;
+                  return super.onUnbind(intent);
+              }
+
+              @Override
+              public void onAccessibilityEvent(AccessibilityEvent event) {}
+
+              @Override
+              public void onInterrupt() {}
+          }
+          EOF_FILE
+          mkdir -p "app/src/main/java/ir/khoshdast/launcher"
+          cat > "app/src/main/java/ir/khoshdast/launcher/MainActivity.java" <<'EOF_FILE'
+          package ir.khoshdast.launcher;
+
+          import android.Manifest;
+          import android.app.Activity;
+          import android.app.AlertDialog;
+          import android.app.KeyguardManager;
+          import android.appwidget.AppWidgetHostView;
+          import android.appwidget.AppWidgetManager;
+          import android.appwidget.AppWidgetProviderInfo;
+          import android.content.BroadcastReceiver;
+          import android.content.ClipData;
+          import android.content.ClipboardManager;
+          import android.content.Context;
+          import android.content.Intent;
+          import android.content.IntentFilter;
+          import android.content.SharedPreferences;
+          import android.content.pm.LauncherApps;
+          import android.content.pm.PackageManager;
+          import android.content.pm.ResolveInfo;
+          import android.content.pm.ShortcutInfo;
+          import android.database.Cursor;
+          import android.graphics.Color;
+          import android.graphics.Outline;
+          import android.hardware.biometrics.BiometricPrompt;
+          import android.hardware.camera2.CameraCharacteristics;
+          import android.hardware.camera2.CameraManager;
+          import android.icu.text.SimpleDateFormat;
+          import android.icu.util.ULocale;
+          import android.net.Uri;
+          import android.os.BatteryManager;
+          import android.os.Build;
+          import android.os.Bundle;
+          import android.os.CancellationSignal;
+          import android.os.Process;
+          import android.provider.AlarmClock;
+          import android.provider.ContactsContract;
+          import android.provider.MediaStore;
+          import android.provider.Settings;
+          import android.text.Editable;
+          import android.text.TextUtils;
+          import android.text.TextWatcher;
+          import android.view.DragEvent;
+          import android.view.Gravity;
+          import android.view.MotionEvent;
+          import android.view.View;
+          import android.view.ViewGroup;
+          import android.view.ViewOutlineProvider;
+          import android.view.inputmethod.InputMethodManager;
+          import android.widget.BaseAdapter;
+          import android.widget.EditText;
+          import android.widget.FrameLayout;
+          import android.widget.GridView;
+          import android.widget.ImageView;
+          import android.widget.LinearLayout;
+          import android.widget.TextClock;
+          import android.widget.TextView;
+
+          import java.text.Collator;
+          import java.util.ArrayList;
+          import java.util.Arrays;
+          import java.util.Collections;
+          import java.util.Date;
+          import java.util.List;
+          import java.util.Locale;
+
+          public class MainActivity extends Activity {
+
+              private static final int REQ_BIND = 1, REQ_CONFIG = 2, REQ_BACKUP = 3,
+                      REQ_RESTORE = 4, REQ_UNLOCK = 5, REQ_CONTACTS = 6;
+              private static final int FROM_PAGE = 0, FROM_DOCK = 1, FROM_DRAWER = 2;
+
+              // What is being dragged
+              private static final class Drag {
+                  int source;
+                  Grid.Item item;
+                  String appId;
+                  View view;
+                  float startX = -1, startY;
+                  boolean moved;
+              }
+
+              private static final String[][] PHONE_SETTINGS = {
+                      {"وای‌فای wifi", Settings.ACTION_WIFI_SETTINGS},
+                      {"بلوتوث bluetooth", Settings.ACTION_BLUETOOTH_SETTINGS},
+                      {"صدا sound", Settings.ACTION_SOUND_SETTINGS},
+                      {"نمایشگر روشنایی display", Settings.ACTION_DISPLAY_SETTINGS},
+                      {"باتری battery", Intent.ACTION_POWER_USAGE_SUMMARY},
+                      {"حافظه storage", Settings.ACTION_INTERNAL_STORAGE_SETTINGS},
+                      {"موقعیت مکانی location", Settings.ACTION_LOCATION_SOURCE_SETTINGS},
+                      {"امنیت security", Settings.ACTION_SECURITY_SETTINGS},
+                      {"برنامه‌ها apps", Settings.ACTION_APPLICATION_SETTINGS},
+                      {"تاریخ و ساعت date", Settings.ACTION_DATE_SETTINGS},
+                      {"زبان language", Settings.ACTION_LOCALE_SETTINGS},
+                      {"حالت پرواز airplane", Settings.ACTION_AIRPLANE_MODE_SETTINGS},
+              };
+
+              SharedPreferences prefs;
+              final Apps apps = new Apps();
+              private Grid grid;
+              private final List<Apps.App> shown = new ArrayList<>();
+              private final List<String> dockIds = new ArrayList<>();
+              private final List<TextView> tabs = new ArrayList<>();
+
+              private FrameLayout root;
+              private LinearLayout home, drawer, dock, results;
+              private PageView pageView;
+              private EditText search;
+              private TextView date, status, note, dots, removeBar, torchButton;
+              private BaseAdapter adapter;
+              private WidgetHost host;
+              private AppWidgetManager widgets;
+              private CameraManager camera;
+              private String torchId;
+              private boolean torchOn, resumed;
+              private float downX, downY;
+              private long lastTap, lastFlip;
+              private int accent, page;
+              private Runnable afterUnlock;
+
+              private final BroadcastReceiver packages = new BroadcastReceiver() {
+                  @Override
+                  public void onReceive(Context context, Intent intent) {
+                      refresh();
+                  }
+              };
+
+              private final CameraManager.TorchCallback torchState = new CameraManager.TorchCallback() {
+                  @Override
+                  public void onTorchModeChanged(String id, boolean enabled) {
+                      if (!id.equals(torchId)) return;
+                      torchOn = enabled;
+                      if (torchButton != null) torchButton.setText(enabled ? "🔦 روشن" : "🔦 چراغ");
+                  }
+              };
+
+              @Override
+              protected void onCreate(Bundle state) {
+                  super.onCreate(state);
+                  prefs = getSharedPreferences("launcher", MODE_PRIVATE);
+                  Ui.theme(this, prefs.getInt("theme", 0));
+                  accent = Ui.ACCENTS[prefs.getInt("accent", 0)];
+                  widgets = AppWidgetManager.getInstance(this);
+                  host = new WidgetHost(getApplicationContext());
+                  apps.load(this, prefs);
+                  grid = Store.loadGrid(prefs, columns(), rows());
+                  migrate();
+
+                  root = new FrameLayout(this);
+                  root.setFitsSystemWindows(true);
+                  root.setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
+                  buildHome();
+                  buildDrawer();
+                  root.addView(home);
+                  root.addView(drawer);
+                  removeBar = Ui.label(this, "✖ حذف از صفحه", 16);
+                  removeBar.setTextColor(Color.WHITE);
+                  removeBar.setBackground(Ui.box(this, 0xDDC62828, 16));
+                  removeBar.setVisibility(View.GONE);
+                  root.addView(removeBar, new FrameLayout.LayoutParams(-1, dp(56), Gravity.TOP));
+                  root.setOnDragListener(this::onDrag);
+                  setContentView(root);
+
+                  IntentFilter filter = new IntentFilter();
+                  filter.addAction(Intent.ACTION_PACKAGE_ADDED);
+                  filter.addAction(Intent.ACTION_PACKAGE_REMOVED);
+                  filter.addAction(Intent.ACTION_PACKAGE_CHANGED);
+                  filter.addDataScheme("package");
+                  registerReceiver(packages, filter);
+
+                  findTorch();
+                  loadDock();
+                  drawPage();
+                  filter();
+              }
+
+              @Override
+              protected void onDestroy() {
+                  unregisterReceiver(packages);
+                  if (camera != null) camera.unregisterTorchCallback(torchState);
+                  Badges.changed = null;
+                  super.onDestroy();
+              }
+
+              @Override
+              protected void onStart() {
+                  super.onStart();
+                  try {
+                      host.startListening();
+                  } catch (RuntimeException e) {
+                      Ui.toast(this, "ویجت‌ها به‌روز نشدند");
+                  }
+              }
+
+              @Override
+              protected void onStop() {
+                  try {
+                      host.stopListening();
+                  } catch (RuntimeException e) {
+                      // some phones throw here; nothing to do
+                  }
+                  super.onStop();
+              }
+
+              @Override
+              protected void onResume() {
+                  super.onResume();
+                  resumed = true;
+                  date.setText(new SimpleDateFormat("EEEE d MMMM y",
+                          new ULocale("fa_IR@calendar=persian")).format(new Date()));
+                  showStatus();
+                  Weather.refresh(prefs, () -> runOnUiThread(this::showStatus));
+                  Badges.changed = () -> {
+                      if (resumed) {
+                          drawPage();
+                          drawDock();
+                          adapter.notifyDataSetChanged();
+                      }
+                  };
+                  Badges.changed.run();
+              }
+
+              @Override
+              protected void onPause() {
+                  resumed = false;
+                  super.onPause();
+              }
+
+              private void showStatus() {
+                  StringBuilder line = new StringBuilder();
+                  Intent intent = registerReceiver(null, new IntentFilter(Intent.ACTION_BATTERY_CHANGED));
+                  if (intent != null) {
+                      int level = intent.getIntExtra(BatteryManager.EXTRA_LEVEL, 0);
+                      int scale = intent.getIntExtra(BatteryManager.EXTRA_SCALE, 100);
+                      boolean charging = intent.getIntExtra(BatteryManager.EXTRA_PLUGGED, 0) != 0;
+                      line.append(charging ? "⚡ " : "🔋 ").append(level * 100 / Math.max(1, scale)).append("٪");
+                  }
+                  String weather = prefs.getString("weather", "");
+                  if (!prefs.getString("city", "").isEmpty() && !weather.isEmpty()) {
+                      line.append("   ").append(weather);
+                  }
+                  long left = prefs.getLong("focusUntil", 0) - System.currentTimeMillis();
+                  if (left > 0) line.append("   🎯 ").append(left / 60000 + 1).append(" دقیقه تمرکز");
+                  status.setText(line.toString());
+              }
+
+              private int columns() {
+                  return prefs.getInt("columns", 4);
+              }
+
+              private int rows() {
+                  return prefs.getInt("rows", 4);
+              }
+
+              private int dp(int value) {
+                  return Ui.dp(this, value);
+              }
+
+              // Carries widgets and folders from version 2 over to the pages
+              private void migrate() {
+                  if (prefs.contains("items")) return;
+                  for (String part : prefs.getString("widgets", "").split(",")) {
+                      if (part.isEmpty()) continue;
+                      Grid.Item item = new Grid.Item();
+                      item.type = Grid.WIDGET;
+                      item.widgetId = Integer.parseInt(part);
+                      item.w = columns();
+                      item.h = 2;
+                      grid.add(item, 0);
+                  }
+                  java.util.Map<String, Grid.Item> folders = new java.util.TreeMap<>();
+                  for (Apps.App app : apps.all) {
+                      String name = prefs.getString("folder:" + app.id, null);
+                      if (name == null) continue;
+                      Grid.Item folder = folders.get(name);
+                      if (folder == null) {
+                          folder = new Grid.Item();
+                          folder.type = Grid.FOLDER;
+                          folder.ref = name;
+                          grid.add(folder, 0);
+                          folders.put(name, folder);
+                      }
+                      folder.apps.add(app.id);
+                  }
+                  save();
+              }
+
+              private void save() {
+                  Store.saveGrid(prefs, grid);
+              }
+
+              void refresh() {
+                  apps.load(this, prefs);
+                  // forget icons of apps that were uninstalled
+                  boolean changed = false;
+                  for (Grid.Item item : new ArrayList<>(grid.items)) {
+                      if (item.type == Grid.APP && gone(item.ref)) {
+                          grid.items.remove(item);
+                          changed = true;
+                      } else if (item.type == Grid.FOLDER) {
+                          for (String id : new ArrayList<>(item.apps)) {
+                              if (gone(id)) {
+                                  grid.removeFromFolder(item, id);
+                                  changed = true;
+                              }
+                          }
+                      }
+                  }
+                  if (changed) save();
+                  loadDock();
+                  drawPage();
+                  filter();
+              }
+
+              private boolean gone(String appId) {
+                  if (apps.find(appId) != null) return false;
+                  String pkg = appId.split("/")[0];
+                  try {
+                      getPackageManager().getPackageInfo(pkg, 0);
+                      return false;
+                  } catch (PackageManager.NameNotFoundException e) {
+                      return true;
+                  }
+              }
+
+              // ---------- Home screen ----------
+
+              private void buildHome() {
+                  home = Ui.column(this);
+                  home.setPadding(dp(12), dp(12), dp(12), dp(8));
+
+                  TextClock clock = new TextClock(this);
+                  clock.setFormat12Hour("h:mm");
+                  clock.setFormat24Hour("HH:mm");
+                  Ui.style(clock, 52);
+                  clock.setOnClickListener(v -> Ui.open(this, new Intent(AlarmClock.ACTION_SHOW_ALARMS)));
+                  home.addView(clock);
+
+                  date = Ui.label(this, "", 16);
+                  home.addView(date);
+                  status = Ui.label(this, "", 13);
+                  home.addView(status);
+
+                  note = Ui.label(this, "", 13);
+                  note.setMaxLines(2);
+                  note.setOnClickListener(v -> editNote());
+                  home.addView(note);
+                  showNote();
+
+                  if (prefs.getBoolean("pill", true)) {
+                      TextView pill = Ui.label(this, "🔍 جستجو یا محاسبه…", 14);
+                      pill.setBackground(Ui.box(this, Ui.chip(), 24));
+                      pill.setPadding(dp(16), dp(10), dp(16), dp(10));
+                      pill.setOnClickListener(v -> {
+                          openDrawer();
+                          search.requestFocus();
+                          keyboard().showSoftInput(search, 0);
+                      });
+                      home.addView(pill, spaced());
+                  }
+                  if (prefs.getBoolean("quick", true)) home.addView(quickRow(), spaced());
+
+                  pageView = new PageView(this);
+                  pageView.setSize(columns(), rows());
+                  pageView.setOnClickListener(v -> {
+                      long now = System.currentTimeMillis();
+                      if (now - lastTap < 350) doubleTap();
+                      lastTap = now;
+                  });
+                  pageView.setOnLongClickListener(v -> {
+                      homeMenu();
+                      return true;
+                  });
+                  home.addView(pageView, new LinearLayout.LayoutParams(-1, 0, 1));
+
+                  dots = Ui.label(this, "", 12);
+                  dots.setPadding(0, dp(4), 0, dp(4));
+                  dots.setOnClickListener(v -> openDrawer());
+                  dots.setOnLongClickListener(v -> {
+                      homeMenu();
+                      return true;
+                  });
+                  home.addView(dots);
+
+                  dock = new LinearLayout(this);
+                  dock.setMinimumHeight(dp(72));
+                  home.addView(dock);
+              }
+
+              private View quickRow() {
+                  LinearLayout row = new LinearLayout(this);
+                  torchButton = quick(row, "🔦 چراغ", this::toggleTorch);
+                  quick(row, "📶 وای‌فای", () -> Ui.open(this, new Intent(Settings.ACTION_WIFI_SETTINGS)));
+                  quick(row, "🔵 بلوتوث", () -> Ui.open(this, new Intent(Settings.ACTION_BLUETOOTH_SETTINGS)));
+                  quick(row, "⚙ تنظیمات", () -> SettingsMenu.show(this));
+                  return row;
+              }
+
+              private TextView quick(LinearLayout row, String text, Runnable action) {
+                  TextView view = Ui.label(this, text, 12);
+                  view.setTextColor(Color.WHITE);
+                  view.setBackground(Ui.box(this, accent & 0x00FFFFFF | 0xBB000000, 14));
+                  view.setPadding(0, dp(8), 0, dp(8));
+                  view.setOnClickListener(v -> action.run());
+                  LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(0, -2, 1);
+                  params.setMargins(dp(3), 0, dp(3), 0);
+                  row.addView(view, params);
+                  return view;
+              }
+
+              private LinearLayout.LayoutParams spaced() {
+                  LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(-1, -2);
+                  params.setMargins(0, dp(4), 0, dp(4));
+                  return params;
+              }
+
+              private void showNote() {
+                  String text = prefs.getString("note", "");
+                  note.setText(text);
+                  note.setVisibility(text.isEmpty() ? View.GONE : View.VISIBLE);
+              }
+
+              private void editNote() {
+                  Ui.ask(this, "یادداشت", prefs.getString("note", ""), text -> {
+                      prefs.edit().putString("note", text).apply();
+                      showNote();
+                  });
+              }
+
+              private void homeMenu() {
+                  Ui.choose(this, "صفحه اصلی",
+                          new String[]{"افزودن ویجت", "یادداشت", "تغییر والپیپر", "تنظیمات لانچر"},
+                          which -> {
+                              if (which == 0) pickWidget();
+                              else if (which == 1) editNote();
+                              else if (which == 2) Ui.open(this, Intent.createChooser(
+                                      new Intent(Intent.ACTION_SET_WALLPAPER), "والپیپر"));
+                              else SettingsMenu.show(this);
+                          });
+              }
+
+              private void doubleTap() {
+                  String action = prefs.getString("go:double", "");
+                  if (action.equals("lock")) {
+                      if (Build.VERSION.SDK_INT < 28 || !LockService.lock()) {
+                          Ui.toast(this, "اول دسترسی قفل صفحه را فعال کنید");
+                          Ui.open(this, new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));
+                      }
+                  } else {
+                      openAssigned("double");
+                  }
+              }
+
+              private void openAssigned(String gesture) {
+                  Apps.App app = apps.find(prefs.getString("go:" + gesture, ""));
+                  if (app != null) launch(app);
+              }
+
+              private void drawPage() {
+                  pageView.removeAllViews();
+                  for (Grid.Item item : grid.items) {
+                      if (item.page != page) continue;
+                      View view = null;
+                      if (item.type == Grid.APP) {
+                          Apps.App app = apps.find(item.ref);
+                          if (app != null && !hidden(app)) view = icon(app, FROM_PAGE, item);
+                      } else if (item.type == Grid.FOLDER) {
+                          view = folderView(item);
+                      } else {
+                          view = widgetView(item);
+                      }
+                      if (view == null) continue;
+                      view.setTag(item);
+                      pageView.addView(view);
+                  }
+                  StringBuilder marks = new StringBuilder();
+                  int count = Math.max(grid.pages(), page + 1);
+                  for (int i = 0; i < count; i++) marks.append(i == page ? "● " : "○ ");
+                  dots.setText(marks + "  ▲");
+              }
+
+              private void showPage(int next, int direction) {
+                  page = next;
+                  drawPage();
+                  pageView.setTranslationX(direction * pageView.getWidth() / 3f);
+                  pageView.setAlpha(0.3f);
+                  pageView.animate().translationX(0).alpha(1).setDuration(180).start();
+              }
+
+              // ---------- Icons and folders ----------
+
+              private View iconBox(View picture, String name, int badge) {
+                  LinearLayout box = Ui.column(this);
+                  box.setGravity(Gravity.CENTER);
+                  FrameLayout frame = new FrameLayout(this);
+                  int limit = rows() >= 6 ? 36 : rows() == 5 ? 44 : 64;
+                  int size = dp(Math.min(limit, prefs.getInt("icon", 52)));
+                  frame.addView(picture, new FrameLayout.LayoutParams(size, size, Gravity.CENTER));
+                  if (badge > 0) {
+                      TextView mark = Ui.label(this, badge > 99 ? "99+" : String.valueOf(badge), 10);
+                      mark.setTextColor(Color.WHITE);
+                      mark.setBackground(Ui.box(this, 0xFFE53935, 10));
+                      mark.setMinWidth(dp(18));
+                      frame.addView(mark, new FrameLayout.LayoutParams(-2, dp(18), Gravity.TOP | Gravity.END));
+                  }
+                  box.addView(frame, new LinearLayout.LayoutParams(size + dp(8), size + dp(4)));
+                  if (prefs.getBoolean("labels", true)) {
+                      TextView label = Ui.label(this, name, 12);
+                      label.setSingleLine(true);
+                      label.setEllipsize(TextUtils.TruncateAt.END);
+                      box.addView(label, new LinearLayout.LayoutParams(-1, -2));
+                  }
+                  box.setContentDescription(name);
+                  return box;
+              }
+
+              private ImageView picture(Apps.App app) {
+                  ImageView image = new ImageView(this);
+                  image.setImageDrawable(app.icon);
+                  if (prefs.getBoolean("round", false)) {
+                      image.setOutlineProvider(new ViewOutlineProvider() {
+                          @Override
+                          public void getOutline(View view, Outline outline) {
+                              outline.setOval(0, 0, view.getWidth(), view.getHeight());
+                          }
+                      });
+                      image.setClipToOutline(true);
+                  }
+                  return image;
+              }
+
+              private int badge(String pkg) {
+                  Integer count = Badges.counts.get(pkg);
+                  return count == null ? 0 : count;
+              }
+
+              private View icon(Apps.App app, int source, Grid.Item item) {
+                  View view = iconBox(picture(app), app.label, badge(app.pkg));
+                  view.setOnClickListener(v -> launch(app));
+                  view.setOnLongClickListener(v -> startDrag(v, source, item, app.id));
+                  return view;
+              }
+
+              private View folderView(Grid.Item folder) {
+                  LinearLayout mini = Ui.column(this);
+                  mini.setBackground(Ui.box(this, Ui.chip(), 16));
+                  mini.setPadding(dp(5), dp(5), dp(5), dp(5));
+                  LinearLayout row = null;
+                  int n = 0, badges = 0;
+                  for (String id : folder.apps) {
+                      Apps.App app = apps.find(id);
+                      if (app == null || hidden(app)) continue;
+                      badges += badge(app.pkg);
+                      if (n >= 4) continue;
+                      if (n % 2 == 0) {
+                          row = new LinearLayout(this);
+                          mini.addView(row, new LinearLayout.LayoutParams(-1, 0, 1));
+                      }
+                      row.addView(picture(app), new LinearLayout.LayoutParams(0, -1, 1));
+                      n++;
+                  }
+                  View view = iconBox(mini, folder.ref, badges);
+                  view.setOnClickListener(v -> openFolder(folder));
+                  view.setOnLongClickListener(v -> startDrag(v, FROM_PAGE, folder, null));
+                  return view;
+              }
+
+              private void openFolder(Grid.Item folder) {
+                  List<Apps.App> list = new ArrayList<>();
+                  for (String id : folder.apps) {
+                      Apps.App app = apps.find(id);
+                      if (app != null && !hidden(app)) list.add(app);
+                  }
+                  GridView view = new GridView(this);
+                  view.setNumColumns(3);
+                  view.setVerticalSpacing(dp(16));
+                  view.setPadding(dp(8), dp(16), dp(8), dp(16));
+                  view.setBackgroundColor(Ui.sheet(255));
+                  AlertDialog dialog = new AlertDialog.Builder(this).setTitle(folder.ref).setView(view).create();
+                  view.setAdapter(new BaseAdapter() {
+                      public int getCount() { return list.size(); }
+                      public Object getItem(int i) { return list.get(i); }
+                      public long getItemId(int i) { return i; }
+                      public View getView(int i, View old, ViewGroup parent) {
+                          Apps.App app = list.get(i);
+                          View cell = iconBox(picture(app), app.label, badge(app.pkg));
+                          cell.setOnClickListener(v -> {
+                              dialog.dismiss();
+                              launch(app);
+                          });
+                          cell.setOnLongClickListener(v -> {
+                              dialog.dismiss();
+                              Ui.choose(MainActivity.this, app.label,
+                                      new String[]{"خارج کردن از پوشه", "اطلاعات برنامه"}, which -> {
+                                          if (which == 0) {
+                                              grid.removeFromFolder(folder, app.id);
+                                              grid.add(Grid.Item.app(app.id), page);
+                                              save();
+                                              drawPage();
+                                          } else {
+                                              appInfo(app);
+                                          }
+                                      });
+                              return true;
+                          });
+                          return cell;
+                      }
+                  });
+                  dialog.show();
+              }
+
+              // ---------- Drag and drop ----------
+
+              private boolean startDrag(View view, int source, Grid.Item item, String appId) {
+                  Drag drag = new Drag();
+                  drag.source = source;
+                  drag.item = item;
+                  drag.appId = appId;
+                  drag.view = view;
+                  return view.startDragAndDrop(null, new View.DragShadowBuilder(view), drag, 0);
+              }
+
+              private boolean onDrag(View v, DragEvent event) {
+                  if (!(event.getLocalState() instanceof Drag)) return false;
+                  Drag drag = (Drag) event.getLocalState();
+                  float x = event.getX(), y = event.getY();
+                  switch (event.getAction()) {
+                      case DragEvent.ACTION_DRAG_LOCATION:
+                          if (drag.startX < 0) {
+                              drag.startX = x;
+                              drag.startY = y;
+                          }
+                          if (!drag.moved && Math.hypot(x - drag.startX, y - drag.startY) > dp(24)) {
+                              drag.moved = true;
+                              if (drag.source == FROM_DRAWER) closeDrawer();
+                              else removeBar.setVisibility(View.VISIBLE);
+                          }
+                          long now = System.currentTimeMillis();
+                          if (drag.moved && now - lastFlip > 800) {
+                              if (x < dp(28) && page > 0) {
+                                  lastFlip = now;
+                                  showPage(page - 1, -1);
+                              } else if (x > root.getWidth() - dp(28) && page < grid.pages()) {
+                                  lastFlip = now;
+                                  showPage(page + 1, 1);
+                              }
+                          }
+                          break;
+                      case DragEvent.ACTION_DROP:
+                          if (drag.moved) drop(drag, x, y);
+                          else dragMenu(drag);
+                          break;
+                      case DragEvent.ACTION_DRAG_ENDED:
+                          removeBar.setVisibility(View.GONE);
+                          drawPage();
+                          drawDock();
+                          break;
+                      default:
+                          break;
+                  }
+                  return true;
+              }
+
+              // Top left corner of a child view, measured from the root
+              private int[] origin(View view) {
+                  int[] a = new int[2], b = new int[2];
+                  view.getLocationInWindow(a);
+                  root.getLocationInWindow(b);
+                  return new int[]{a[0] - b[0], a[1] - b[1]};
+              }
+
+              private void drop(Drag drag, float x, float y) {
+                  if (removeBar.getVisibility() == View.VISIBLE && y < dp(64)) {
+                      if (drag.source == FROM_DOCK) {
+                          dockIds.remove(drag.appId);
+                          saveDock();
+                      } else if (drag.item != null) {
+                          if (drag.item.type == Grid.WIDGET) host.deleteAppWidgetId(drag.item.widgetId);
+                          grid.items.remove(drag.item);
+                          save();
+                      }
+                      return;
+                  }
+                  int[] dockAt = origin(dock);
+                  if (y >= dockAt[1]) {
+                      dropOnDock(drag, x - dockAt[0]);
+                      return;
+                  }
+                  int[] at = origin(pageView);
+                  float px = x - at[0], py = y - at[1];
+                  if (px < 0 || py < 0 || px >= pageView.getWidth() || py >= pageView.getHeight()) return;
+                  int cellX = (int) (px / pageView.cellWidth());
+                  int cellY = (int) (py / pageView.cellHeight());
+
+                  Grid.Item item = drag.item != null ? drag.item : Grid.Item.app(drag.appId);
+                  if (item.type == Grid.WIDGET) {
+                      // keep the widget centred under the finger
+                      cellX -= item.w / 2;
+                      cellY -= item.h / 2;
+                  }
+                  Grid.Item target = grid.at(page, cellX, cellY, item);
+                  boolean done;
+                  if (target != null && item.type == Grid.APP) {
+                      done = grid.merge(target, item.ref, "پوشه");
+                      if (done) grid.items.remove(item);
+                  } else {
+                      done = grid.move(item, page, cellX, cellY);
+                  }
+                  if (!done) {
+                      Ui.toast(this, "اینجا جا نیست");
+                      return;
+                  }
+                  if (drag.source == FROM_DOCK) {
+                      dockIds.remove(drag.appId);
+                      saveDock();
+                  }
+                  save();
+              }
+
+              private void dropOnDock(Drag drag, float x) {
+                  String id = drag.appId;
+                  if (id == null) return;
+                  int old = dockIds.indexOf(id);
+                  if (old < 0 && dockIds.size() >= prefs.getInt("dockSize", 5)) {
+                      Ui.toast(this, "پایین صفحه پر است");
+                      return;
+                  }
+                  if (old >= 0) dockIds.remove(old);
+                  // the row runs right to left
+                  int slot = (int) ((dock.getWidth() - x) * (dockIds.size() + 1) / Math.max(1, dock.getWidth()));
+                  dockIds.add(Math.max(0, Math.min(slot, dockIds.size())), id);
+                  saveDock();
+                  if (drag.source == FROM_PAGE && drag.item != null) {
+                      grid.items.remove(drag.item);
+                      save();
+                  }
+              }
+
+              // Long press released without moving
+              private void dragMenu(Drag drag) {
+                  Grid.Item item = drag.item;
+                  if (item != null && item.type == Grid.WIDGET) {
+                      widgetMenu(item);
+                  } else if (item != null && item.type == Grid.FOLDER) {
+                      Ui.choose(this, item.ref, new String[]{"تغییر نام پوشه", "حذف پوشه"}, which -> {
+                          if (which == 0) {
+                              Ui.ask(this, "نام پوشه", item.ref, text -> {
+                                  if (!text.isEmpty()) item.ref = text;
+                                  save();
+                                  drawPage();
+                              });
+                          } else {
+                              grid.items.remove(item);
+                              save();
+                              drawPage();
+                          }
+                      });
+                  } else {
+                      Apps.App app = apps.find(drag.appId);
+                      if (app != null) appMenu(app, drag);
+                  }
+              }
+
+              // ---------- Dock ----------
+
+              private void loadDock() {
+                  dockIds.clear();
+                  String saved = prefs.getString("dock", null);
+                  if (saved == null) {
+                      addDefault(new Intent(Intent.ACTION_DIAL));
+                      addDefault(new Intent(Intent.ACTION_SENDTO, Uri.parse("smsto:")));
+                      addDefault(new Intent(Intent.ACTION_VIEW, Uri.parse("https://example.com")));
+                      addDefault(new Intent(MediaStore.INTENT_ACTION_STILL_IMAGE_CAMERA));
+                      saveDock();
+                  } else if (!saved.isEmpty()) {
+                      dockIds.addAll(Arrays.asList(saved.split(";")));
+                  }
+                  for (String id : new ArrayList<>(dockIds)) {
+                      if (gone(id)) dockIds.remove(id);
+                  }
+                  drawDock();
+              }
+
+              private void addDefault(Intent intent) {
+                  ResolveInfo info = getPackageManager().resolveActivity(intent, 0);
+                  if (info == null) return;
+                  for (Apps.App app : apps.all) {
+                      if (app.pkg.equals(info.activityInfo.packageName) && !dockIds.contains(app.id)) {
+                          dockIds.add(app.id);
+                          return;
+                      }
+                  }
+              }
+
+              private void saveDock() {
+                  prefs.edit().putString("dock", TextUtils.join(";", dockIds)).apply();
+              }
+
+              private void drawDock() {
+                  dock.removeAllViews();
+                  for (String id : dockIds) {
+                      Apps.App app = apps.find(id);
+                      if (app != null && !hidden(app)) {
+                          dock.addView(icon(app, FROM_DOCK, null), new LinearLayout.LayoutParams(0, -2, 1));
+                      }
+                  }
+              }
+
+              // ---------- App list and search ----------
+
+              private void buildDrawer() {
+                  drawer = Ui.column(this);
+                  drawer.setBackgroundColor(Ui.sheet(prefs.getInt("opacity", 230)));
+                  drawer.setPadding(dp(8), dp(12), dp(8), 0);
+                  drawer.setVisibility(View.GONE);
+
+                  search = new EditText(this);
+                  search.setHint("برنامه، مخاطب، تنظیمات، محاسبه…");
+                  search.setSingleLine(true);
+                  search.setTextColor(Ui.text());
+                  search.setHintTextColor(Color.GRAY);
+                  search.addTextChangedListener(new TextWatcher() {
+                      public void beforeTextChanged(CharSequence s, int a, int b, int c) {}
+                      public void onTextChanged(CharSequence s, int a, int b, int c) {}
+                      public void afterTextChanged(Editable s) { filter(); }
+                  });
+                  search.setOnEditorActionListener((v, action, event) -> {
+                      if (!shown.isEmpty()) launch(shown.get(0));
+                      return true;
+                  });
+                  drawer.addView(search);
+
+                  results = Ui.column(this);
+                  drawer.addView(results);
+
+                  LinearLayout row = new LinearLayout(this);
+                  String[] names = {"الفبا", "پرکاربرد", "تازه‌ها"};
+                  for (int i = 0; i < names.length; i++) {
+                      final int mode = i;
+                      TextView tab = Ui.label(this, names[i], 13);
+                      tab.setPadding(0, dp(8), 0, dp(8));
+                      tab.setOnClickListener(v -> {
+                          prefs.edit().putInt("sort", mode).apply();
+                          filter();
+                      });
+                      tabs.add(tab);
+                      row.addView(tab, new LinearLayout.LayoutParams(0, -2, 1));
+                  }
+                  drawer.addView(row);
+
+                  GridView list = new GridView(this);
+                  list.setNumColumns(columns());
+                  list.setVerticalSpacing(dp(16));
+                  list.setPadding(0, dp(12), 0, dp(12));
+                  list.setClipToPadding(false);
+                  adapter = new BaseAdapter() {
+                      public int getCount() { return shown.size(); }
+                      public Object getItem(int i) { return shown.get(i); }
+                      public long getItemId(int i) { return i; }
+                      public View getView(int i, View old, ViewGroup parent) {
+                          return icon(shown.get(i), FROM_DRAWER, null);
+                      }
+                  };
+                  list.setAdapter(adapter);
+                  drawer.addView(list, new LinearLayout.LayoutParams(-1, 0, 1));
+              }
+
+              // Arabic and Persian forms of the same letter should match
+              private static String normalize(String text) {
+                  return text.toLowerCase(Locale.ROOT)
+                          .replace('ي', 'ی')
+                          .replace('ك', 'ک')
+                          .replace("‌", "")
+                          .trim();
+              }
+
+              boolean hidden(Apps.App app) {
+                  return prefs.getBoolean("hidden:" + app.id, false);
+              }
+
+              private void filter() {
+                  String raw = search.getText().toString().trim();
+                  String query = normalize(raw);
+                  shown.clear();
+                  for (Apps.App app : apps.all) {
+                      if (hidden(app)) continue;
+                      if (normalize(app.label).contains(query)
+                              || normalize(app.original).contains(query)) shown.add(app);
+                  }
+                  int sort = prefs.getInt("sort", 0);
+                  Collator collator = Collator.getInstance(new Locale("fa"));
+                  Collections.sort(shown, (a, b) -> {
+                      int result = 0;
+                      if (sort == 1) {
+                          result = prefs.getInt("count:" + b.id, 0) - prefs.getInt("count:" + a.id, 0);
+                      } else if (sort == 2) {
+                          result = Long.compare(b.installed, a.installed);
+                      }
+                      return result != 0 ? result : collator.compare(a.label, b.label);
+                  });
+                  for (int i = 0; i < tabs.size(); i++) {
+                      tabs.get(i).setBackground(Ui.box(this, i == sort ? accent & 0x99FFFFFF : 0, 12));
+                  }
+                  adapter.notifyDataSetChanged();
+                  showResults(raw);
+              }
+
+              private void result(String text, Runnable action) {
+                  TextView view = Ui.label(this, text, 15);
+                  view.setBackground(Ui.box(this, accent & 0x00FFFFFF | 0x55000000, 12));
+                  view.setPadding(dp(12), dp(8), dp(12), dp(8));
+                  view.setOnClickListener(v -> action.run());
+                  results.addView(view, spaced());
+              }
+
+              // Calculator, contacts, phone settings and web search
+              private void showResults(String text) {
+                  results.removeAllViews();
+                  if (text.isEmpty()) return;
+                  String value = Calc.solve(text);
+                  if (value != null) {
+                      result("= " + value + "   (برای کپی بزنید)", () -> {
+                          ClipboardManager clip = (ClipboardManager) getSystemService(CLIPBOARD_SERVICE);
+                          clip.setPrimaryClip(ClipData.newPlainText("result", value));
+                          Ui.toast(this, "کپی شد");
+                      });
+                  }
+                  String query = normalize(text);
+                  if (query.length() >= 2) {
+                      showContacts(text);
+                      int found = 0;
+                      for (String[] setting : PHONE_SETTINGS) {
+                          if (found < 2 && normalize(setting[0]).contains(query)) {
+                              found++;
+                              result("⚙ " + setting[0], () -> Ui.open(this, new Intent(setting[1])));
+                          }
+                      }
+                  }
+                  result("🌐 جستجوی «" + text + "» در وب", () -> Ui.open(this, new Intent(Intent.ACTION_VIEW,
+                          Uri.parse("https://www.google.com/search?q=" + Uri.encode(text)))));
+              }
+
+              private void showContacts(String text) {
+                  if (!prefs.getBoolean("contacts", false)
+                          || checkSelfPermission(Manifest.permission.READ_CONTACTS)
+                          != PackageManager.PERMISSION_GRANTED) return;
+                  Uri uri = Uri.withAppendedPath(
+                          ContactsContract.CommonDataKinds.Phone.CONTENT_FILTER_URI, Uri.encode(text));
+                  String[] columns = {ContactsContract.CommonDataKinds.Phone.DISPLAY_NAME,
+                          ContactsContract.CommonDataKinds.Phone.NUMBER};
+                  try (Cursor cursor = getContentResolver().query(uri, columns, null, null, null)) {
+                      int found = 0;
+                      while (cursor != null && found < 3 && cursor.moveToNext()) {
+                          String name = cursor.getString(0);
+                          String number = cursor.getString(1);
+                          found++;
+                          result("📞 " + name + "  " + number, () -> Ui.open(this,
+                                  new Intent(Intent.ACTION_DIAL, Uri.fromParts("tel", number, null))));
+                      }
+                  } catch (RuntimeException e) {
+                      // contacts are unavailable
+                  }
+              }
+
+              void enableContacts() {
+                  prefs.edit().putBoolean("contacts", true).apply();
+                  requestPermissions(new String[]{Manifest.permission.READ_CONTACTS}, REQ_CONTACTS);
+              }
+
+              // ---------- Opening apps ----------
+
+              boolean blocked(Apps.App app) {
+                  return prefs.getLong("focusUntil", 0) > System.currentTimeMillis()
+                          && prefs.getBoolean("block:" + app.id, false);
+              }
+
+              void launch(Apps.App app) {
+                  if (blocked(app)) {
+                      Ui.toast(this, "حالت تمرکز روشن است");
+                      return;
+                  }
+                  try {
+                      startActivity(app.intent);
+                      String key = "count:" + app.id;
+                      prefs.edit().putInt(key, prefs.getInt(key, 0) + 1).apply();
+                      closeDrawer();
+                  } catch (Exception e) {
+                      Ui.toast(this, "این برنامه باز نشد");
+                  }
+              }
+
+              private void appInfo(Apps.App app) {
+                  Ui.open(this, new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS,
+                          Uri.parse("package:" + app.pkg)));
+              }
+
+              // Shortcuts are only available to the default launcher (Android 7.1+)
+              private List<ShortcutInfo> shortcuts(Apps.App app) {
+                  List<ShortcutInfo> list = new ArrayList<>();
+                  if (Build.VERSION.SDK_INT < 25 || blocked(app)) return list;
+                  try {
+                      LauncherApps service = (LauncherApps) getSystemService(LAUNCHER_APPS_SERVICE);
+                      if (!service.hasShortcutHostPermission()) return list;
+                      LauncherApps.ShortcutQuery query = new LauncherApps.ShortcutQuery();
+                      query.setPackage(app.pkg);
+                      query.setQueryFlags(LauncherApps.ShortcutQuery.FLAG_MATCH_DYNAMIC
+                              | LauncherApps.ShortcutQuery.FLAG_MATCH_MANIFEST);
+                      List<ShortcutInfo> found = service.getShortcuts(query, Process.myUserHandle());
+                      if (found != null) {
+                          for (ShortcutInfo s : found) {
+                              if (s.isEnabled() && list.size() < 5) list.add(s);
+                          }
+                      }
+                  } catch (RuntimeException e) {
+                      list.clear();
+                  }
+                  return list;
+              }
+
+              private void startShortcut(ShortcutInfo shortcut) {
+                  if (Build.VERSION.SDK_INT < 25) return;
+                  try {
+                      LauncherApps service = (LauncherApps) getSystemService(LAUNCHER_APPS_SERVICE);
+                      service.startShortcut(shortcut, null, null);
+                      closeDrawer();
+                  } catch (RuntimeException e) {
+                      Ui.toast(this, "این میانبر باز نشد");
+                  }
+              }
+
+              private void appMenu(Apps.App app, Drag drag) {
+                  List<String> names = new ArrayList<>();
+                  List<Runnable> actions = new ArrayList<>();
+                  if (Build.VERSION.SDK_INT >= 25) {
+                      for (ShortcutInfo s : shortcuts(app)) {
+                          CharSequence label = s.getShortLabel();
+                          names.add("➜ " + (label == null ? app.label : label.toString()));
+                          actions.add(() -> startShortcut(s));
+                      }
+                  }
+                  if (drag.source == FROM_DRAWER) {
+                      names.add("افزودن به صفحه اصلی");
+                      actions.add(() -> {
+                          grid.add(Grid.Item.app(app.id), page);
+                          save();
+                          drawPage();
+                          Ui.toast(this, "اضافه شد");
+                      });
+                  } else {
+                      names.add("حذف از صفحه");
+                      actions.add(() -> {
+                          if (drag.source == FROM_DOCK) {
+                              dockIds.remove(app.id);
+                              saveDock();
+                              drawDock();
+                          } else {
+                              grid.items.remove(drag.item);
+                              save();
+                              drawPage();
+                          }
+                      });
+                  }
+                  names.add("تغییر نام");
+                  actions.add(() -> Ui.ask(this, "نام تازه (خالی = نام اصلی)", app.label, text -> {
+                      SharedPreferences.Editor edit = prefs.edit();
+                      if (text.isEmpty()) edit.remove("name:" + app.id);
+                      else edit.putString("name:" + app.id, text);
+                      edit.apply();
+                      refresh();
+                  }));
+                  names.add("مخفی کردن");
+                  actions.add(() -> {
+                      prefs.edit().putBoolean("hidden:" + app.id, true).apply();
+                      drawPage();
+                      drawDock();
+                      filter();
+                      Ui.toast(this, "از تنظیمات لانچر در دسترس است");
+                  });
+                  names.add("اطلاعات برنامه");
+                  actions.add(() -> appInfo(app));
+                  names.add("حذف برنامه");
+                  actions.add(() -> Ui.open(this,
+                          new Intent(Intent.ACTION_DELETE, Uri.parse("package:" + app.pkg))));
+                  Ui.choose(this, app.label, names.toArray(new String[0]), which -> actions.get(which).run());
+              }
+
+              // ---------- Widgets ----------
+
+              private View widgetView(Grid.Item item) {
+                  AppWidgetProviderInfo info = widgets.getAppWidgetInfo(item.widgetId);
+                  if (info == null) {
+                      TextView missing = Ui.label(this, "ویجت در دسترس نیست", 13);
+                      missing.setBackground(Ui.box(this, Ui.chip(), 16));
+                      missing.setOnLongClickListener(v -> startDrag(v, FROM_PAGE, item, null));
+                      return missing;
+                  }
+                  AppWidgetHostView view = host.createView(getApplicationContext(), item.widgetId, info);
+                  view.setOnLongClickListener(v -> startDrag(v, FROM_PAGE, item, null));
+                  view.post(() -> {
+                      float density = getResources().getDisplayMetrics().density;
+                      int w = (int) (view.getWidth() / density);
+                      int h = (int) (view.getHeight() / density);
+                      if (w > 0 && h > 0) view.updateAppWidgetSize(null, w, h, w, h);
+                  });
+                  return view;
+              }
+
+              private void widgetMenu(Grid.Item item) {
+                  String[] names = {"پهن‌تر", "باریک‌تر", "بلندتر", "کوتاه‌تر", "حذف ویجت"};
+                  Ui.choose(this, "ویجت", names, which -> {
+                      if (which == 4) {
+                          host.deleteAppWidgetId(item.widgetId);
+                          grid.items.remove(item);
+                      } else {
+                          int dw = which == 0 ? 1 : which == 1 ? -1 : 0;
+                          int dh = which == 2 ? 1 : which == 3 ? -1 : 0;
+                          if (!grid.resize(item, dw, dh)) Ui.toast(this, "جا برای این اندازه نیست");
+                      }
+                      save();
+                      drawPage();
+                  });
+              }
+
+              private void pickWidget() {
+                  List<AppWidgetProviderInfo> list = widgets.getInstalledProviders();
+                  String[] names = new String[list.size()];
+                  for (int i = 0; i < names.length; i++) {
+                      names[i] = list.get(i).loadLabel(getPackageManager());
+                  }
+                  Ui.choose(this, "ویجت", names, which -> {
+                      AppWidgetProviderInfo info = list.get(which);
+                      int id = host.allocateAppWidgetId();
+                      prefs.edit().putInt("pending", id).apply();
+                      if (widgets.bindAppWidgetIdIfAllowed(id, info.provider)) {
+                          configureWidget(id);
+                      } else {
+                          Intent bind = new Intent(AppWidgetManager.ACTION_APPWIDGET_BIND)
+                                  .putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, id)
+                                  .putExtra(AppWidgetManager.EXTRA_APPWIDGET_PROVIDER, info.provider);
+                          startActivityForResult(bind, REQ_BIND);
+                      }
+                  });
+              }
+
+              private void configureWidget(int id) {
+                  AppWidgetProviderInfo info = widgets.getAppWidgetInfo(id);
+                  if (info != null && info.configure != null) {
+                      try {
+                          host.startAppWidgetConfigureActivityForResult(this, id, 0, REQ_CONFIG, null);
+                          return;
+                      } catch (Exception e) {
+                          Ui.toast(this, "تنظیم این ویجت باز نشد");
+                      }
+                  }
+                  keepWidget(id);
+              }
+
+              private void keepWidget(int id) {
+                  AppWidgetProviderInfo info = widgets.getAppWidgetInfo(id);
+                  if (info == null) return;
+                  Grid.Item item = new Grid.Item();
+                  item.type = Grid.WIDGET;
+                  item.widgetId = id;
+                  if (pageView.getWidth() > 0 && pageView.getHeight() > 0) {
+                      item.w = (info.minWidth + pageView.cellWidth() - 1) / pageView.cellWidth();
+                      item.h = (info.minHeight + pageView.cellHeight() - 1) / pageView.cellHeight();
+                  } else {
+                      item.w = columns();
+                      item.h = 2;
+                  }
+                  grid.add(item, page);
+                  page = item.page;
+                  save();
+                  drawPage();
+              }
+
+              // ---------- Backup, lock and results from other screens ----------
+
+              void backup() {
+                  startActivityForResult(new Intent(Intent.ACTION_CREATE_DOCUMENT)
+                          .addCategory(Intent.CATEGORY_OPENABLE)
+                          .setType("application/json")
+                          .putExtra(Intent.EXTRA_TITLE, "launcher-backup.json"), REQ_BACKUP);
+              }
+
+              void restore() {
+                  startActivityForResult(new Intent(Intent.ACTION_OPEN_DOCUMENT)
+                          .addCategory(Intent.CATEGORY_OPENABLE)
+                          .setType("*/*"), REQ_RESTORE);
+              }
+
+              // Asks for fingerprint or screen lock before running the action
+              void unlock(Runnable action) {
+                  KeyguardManager keyguard = (KeyguardManager) getSystemService(KEYGUARD_SERVICE);
+                  if (!keyguard.isDeviceSecure()) {
+                      action.run();
+                  } else if (Build.VERSION.SDK_INT >= 29) {
+                      new BiometricPrompt.Builder(this)
+                              .setTitle("برنامه‌های مخفی")
+                              .setDeviceCredentialAllowed(true)
+                              .build()
+                              .authenticate(new CancellationSignal(), getMainExecutor(),
+                                      new BiometricPrompt.AuthenticationCallback() {
+                                          @Override
+                                          public void onAuthenticationSucceeded(
+                                                  BiometricPrompt.AuthenticationResult result) {
+                                              action.run();
+                                          }
+                                      });
+                  } else {
+                      afterUnlock = action;
+                      startActivityForResult(
+                              keyguard.createConfirmDeviceCredentialIntent("برنامه‌های مخفی", null),
+                              REQ_UNLOCK);
+                  }
+              }
+
+              @Override
+              protected void onActivityResult(int request, int result, Intent data) {
+                  super.onActivityResult(request, result, data);
+                  boolean ok = result == RESULT_OK;
+                  if (request == REQ_BIND || request == REQ_CONFIG) {
+                      int id = prefs.getInt("pending", -1);
+                      if (id == -1) return;
+                      if (!ok) host.deleteAppWidgetId(id);
+                      else if (request == REQ_BIND) configureWidget(id);
+                      else keepWidget(id);
+                  } else if (request == REQ_UNLOCK) {
+                      if (ok && afterUnlock != null) afterUnlock.run();
+                      afterUnlock = null;
+                  } else if (ok && data != null && request == REQ_BACKUP) {
+                      boolean saved = Store.backup(prefs, getContentResolver(), data.getData());
+                      Ui.toast(this, saved ? "پشتیبان ذخیره شد" : "ذخیره نشد");
+                  } else if (ok && data != null && request == REQ_RESTORE) {
+                      if (Store.restore(prefs, getContentResolver(), data.getData())) recreate();
+                      else Ui.toast(this, "این فایل پشتیبان معتبر نیست");
+                  }
+              }
+
+              // ---------- Torch, notifications, keyboard, drawer ----------
+
+              private void findTorch() {
+                  camera = (CameraManager) getSystemService(CAMERA_SERVICE);
+                  try {
+                      for (String id : camera.getCameraIdList()) {
+                          Boolean flash = camera.getCameraCharacteristics(id)
+                                  .get(CameraCharacteristics.FLASH_INFO_AVAILABLE);
+                          if (flash != null && flash) {
+                              torchId = id;
+                              break;
+                          }
+                      }
+                      camera.registerTorchCallback(torchState, null);
+                  } catch (Exception e) {
+                      torchId = null;
+                  }
+              }
+
+              private void toggleTorch() {
+                  try {
+                      camera.setTorchMode(torchId, !torchOn);
+                  } catch (Exception e) {
+                      Ui.toast(this, "چراغ‌قوه در دسترس نیست");
+                  }
+              }
+
+              private void openNotifications() {
+                  try {
+                      Object bar = getSystemService("statusbar");
+                      Class.forName("android.app.StatusBarManager")
+                              .getMethod("expandNotificationsPanel")
+                              .invoke(bar);
+                  } catch (Exception e) {
+                      Ui.toast(this, "باز کردن اعلان‌ها ممکن نشد");
+                  }
+              }
+
+              private InputMethodManager keyboard() {
+                  return (InputMethodManager) getSystemService(INPUT_METHOD_SERVICE);
+              }
+
+              private void openDrawer() {
+                  drawer.setVisibility(View.VISIBLE);
+                  home.setVisibility(View.INVISIBLE);
+                  drawer.setTranslationY(dp(160));
+                  drawer.setAlpha(0);
+                  drawer.animate().translationY(0).alpha(1).setDuration(180).start();
+                  filter();
+              }
+
+              private void closeDrawer() {
+                  if (drawer.getVisibility() != View.VISIBLE) return;
+                  search.setText("");
+                  keyboard().hideSoftInputFromWindow(search.getWindowToken(), 0);
+                  drawer.setVisibility(View.GONE);
+                  home.setVisibility(View.VISIBLE);
+                  home.setAlpha(0);
+                  home.animate().alpha(1).setDuration(150).start();
+              }
+
+              // Swipes: up = apps, down = notifications, sideways = pages
+              @Override
+              public boolean dispatchTouchEvent(MotionEvent event) {
+                  if (event.getAction() == MotionEvent.ACTION_DOWN) {
+                      downX = event.getX();
+                      downY = event.getY();
+                  } else if (event.getAction() == MotionEvent.ACTION_UP
+                          && home.getVisibility() == View.VISIBLE) {
+                      float x = event.getX() - downX;
+                      float y = event.getY() - downY;
+                      Runnable action = null;
+                      if (Math.abs(y) > dp(80) && Math.abs(y) > Math.abs(x)) {
+                          if (y < 0) action = this::openDrawer;
+                          else action = this::openNotifications;
+                      } else if (Math.abs(x) > dp(80) && Math.abs(x) > Math.abs(y)) {
+                          // past the last page, a swipe opens the assigned app
+                          if (x < 0 && page < grid.pages() - 1) action = () -> showPage(page + 1, 1);
+                          else if (x > 0 && page > 0) action = () -> showPage(page - 1, -1);
+                          else if (x < 0) action = () -> openAssigned("left");
+                          else action = () -> openAssigned("right");
+                      }
+                      if (action != null) {
+                          event.setAction(MotionEvent.ACTION_CANCEL);
+                          super.dispatchTouchEvent(event);
+                          action.run();
+                          return true;
+                      }
+                  }
+                  return super.dispatchTouchEvent(event);
+              }
+
+              @Override
+              protected void onNewIntent(Intent intent) {
+                  super.onNewIntent(intent);
+                  if (drawer.getVisibility() == View.VISIBLE) closeDrawer();
+                  else if (page != 0) showPage(0, -1);
+              }
+
+              @Override
+              @SuppressWarnings("deprecation")
+              public void onBackPressed() {
+                  closeDrawer();
+              }
+          }
+          EOF_FILE
+          mkdir -p "app/src/main/java/ir/khoshdast/launcher"
+          cat > "app/src/main/java/ir/khoshdast/launcher/PageView.java" <<'EOF_FILE'
+          package ir.khoshdast.launcher;
+
+          import android.content.Context;
+          import android.view.View;
+          import android.view.ViewGroup;
+
+          // One home page: children are placed on grid cells
+          final class PageView extends ViewGroup {
+
+              private int cols = 4, rows = 5;
+
+              PageView(Context context) {
+                  super(context);
+                  setLayoutDirection(View.LAYOUT_DIRECTION_LTR);
+              }
+
+              void setSize(int cols, int rows) {
+                  this.cols = cols;
+                  this.rows = rows;
+              }
+
+              int cellWidth() {
+                  return Math.max(1, getWidth() / cols);
+              }
+
+              int cellHeight() {
+                  return Math.max(1, getHeight() / rows);
+              }
+
+              @Override
+              protected void onMeasure(int widthSpec, int heightSpec) {
+                  int width = MeasureSpec.getSize(widthSpec);
+                  int height = MeasureSpec.getSize(heightSpec);
+                  setMeasuredDimension(width, height);
+                  for (int i = 0; i < getChildCount(); i++) {
+                      View child = getChildAt(i);
+                      Grid.Item item = (Grid.Item) child.getTag();
+                      child.measure(
+                              MeasureSpec.makeMeasureSpec(width / cols * item.w, MeasureSpec.EXACTLY),
+                              MeasureSpec.makeMeasureSpec(height / rows * item.h, MeasureSpec.EXACTLY));
+                  }
+              }
+
+              @Override
+              protected void onLayout(boolean changed, int l, int t, int r, int b) {
+                  int cw = (r - l) / cols, ch = (b - t) / rows;
+                  for (int i = 0; i < getChildCount(); i++) {
+                      View child = getChildAt(i);
+                      Grid.Item item = (Grid.Item) child.getTag();
+                      child.layout(item.x * cw, item.y * ch, (item.x + item.w) * cw, (item.y + item.h) * ch);
+                  }
+              }
+          }
+          EOF_FILE
+          mkdir -p "app/src/main/java/ir/khoshdast/launcher"
+          cat > "app/src/main/java/ir/khoshdast/launcher/SettingsMenu.java" <<'EOF_FILE'
+          package ir.khoshdast.launcher;
+
+          import android.app.KeyguardManager;
+          import android.content.Context;
+          import android.content.Intent;
+          import android.provider.Settings;
+
+          import java.util.ArrayList;
+          import java.util.List;
+
+          // All launcher settings, shown as dialogs
+          final class SettingsMenu {
+
+              private SettingsMenu() {}
+
+              static void show(MainActivity a) {
+                  String[] items = {
+                          "ظاهر", "صفحه و چیدمان", "حرکت‌ها", "جستجو و آب‌وهوا",
+                          "برنامه‌های مخفی", "حالت تمرکز", "نشان اعلان (دادن دسترسی)",
+                          "پشتیبان‌گیری", "بازگردانی پشتیبان", "انتخاب لانچر پیش‌فرض"
+                  };
+                  Ui.choose(a, "تنظیمات", items, which -> {
+                      if (which == 0) looks(a);
+                      else if (which == 1) layout(a);
+                      else if (which == 2) gestures(a);
+                      else if (which == 3) search(a);
+                      else if (which == 4) hiddenMenu(a);
+                      else if (which == 5) focus(a);
+                      else if (which == 6) Ui.open(a,
+                              new Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS));
+                      else if (which == 7) a.backup();
+                      else if (which == 8) {
+                          if (a.prefs.getBoolean("lockHidden", false)) a.unlock(a::restore);
+                          else a.restore();
+                      }
+                      else Ui.open(a, new Intent(Settings.ACTION_HOME_SETTINGS));
+                  });
+              }
+
+              private static void looks(MainActivity a) {
+                  String[] items = {"تم", "رنگ اصلی", "آیکون‌پک", "اندازه آیکون", "آیکون گرد: روشن/خاموش",
+                          "نام زیر آیکون: روشن/خاموش", "تیرگی لیست برنامه‌ها"};
+                  Ui.choose(a, "ظاهر", items, which -> {
+                      if (which == 0) option(a, "theme", new String[]{"خودکار", "تیره", "روشن"}, 0, 1, 2);
+                      else if (which == 1) option(a, "accent",
+                              new String[]{"سبزآبی", "آبی", "بنفش", "قرمز", "نارنجی", "خاکستری"},
+                              0, 1, 2, 3, 4, 5);
+                      else if (which == 2) iconPack(a);
+                      else if (which == 3) option(a, "icon", new String[]{"کوچک", "متوسط", "بزرگ"}, 40, 52, 62);
+                      else if (which == 4) flip(a, "round", false);
+                      else if (which == 5) flip(a, "labels", true);
+                      else option(a, "opacity", new String[]{"کم", "متوسط", "زیاد"}, 160, 215, 250);
+                  });
+              }
+
+              private static void layout(MainActivity a) {
+                  String[] items = {"تعداد ستون‌ها", "تعداد ردیف‌ها", "تعداد برنامه‌های پایین",
+                          "نوار جستجو: روشن/خاموش", "دکمه‌های سریع: روشن/خاموش"};
+                  Ui.choose(a, "صفحه و چیدمان", items, which -> {
+                      if (which == 0) option(a, "columns", new String[]{"۳", "۴", "۵", "۶"}, 3, 4, 5, 6);
+                      else if (which == 1) option(a, "rows", new String[]{"۳", "۴", "۵", "۶"}, 3, 4, 5, 6);
+                      else if (which == 2) option(a, "dockSize", new String[]{"۴", "۵"}, 4, 5);
+                      else if (which == 3) flip(a, "pill", true);
+                      else flip(a, "quick", true);
+                  });
+              }
+
+              private static void gestures(MainActivity a) {
+                  String[] items = {"دو بار ضربه: قفل صفحه", "دو بار ضربه: باز کردن برنامه",
+                          "کشیدن به چپ در صفحه آخر", "کشیدن به راست در صفحه اول"};
+                  Ui.choose(a, "حرکت‌ها", items, which -> {
+                      if (which == 0) {
+                          a.prefs.edit().putString("go:double", "lock").apply();
+                          Ui.toast(a, "دسترسی «قفل صفحه با دو ضربه» را روشن کنید");
+                          Ui.open(a, new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));
+                      } else {
+                          assign(a, which == 1 ? "double" : which == 2 ? "left" : "right");
+                      }
+                  });
+              }
+
+              private static void assign(MainActivity a, String gesture) {
+                  List<Apps.App> list = a.apps.all;
+                  String[] names = new String[list.size() + 1];
+                  names[0] = "هیچ‌کدام";
+                  for (int i = 0; i < list.size(); i++) names[i + 1] = list.get(i).label;
+                  Ui.choose(a, "کدام برنامه باز شود؟", names, which -> a.prefs.edit()
+                          .putString("go:" + gesture, which == 0 ? "" : list.get(which - 1).id)
+                          .apply());
+              }
+
+              private static void search(MainActivity a) {
+                  String[] items = {"جستجوی مخاطبین: فعال کردن", "شهر آب‌وهوا"};
+                  Ui.choose(a, "جستجو و آب‌وهوا", items, which -> {
+                      if (which == 0) {
+                          a.enableContacts();
+                      } else {
+                          Ui.ask(a, "نام شهر (خالی = خاموش)", a.prefs.getString("city", ""), city -> {
+                              a.prefs.edit().putString("city", city)
+                                      .remove("weather").remove("weatherTime").apply();
+                              a.recreate();
+                          });
+                      }
+                  });
+              }
+
+              private static void iconPack(MainActivity a) {
+                  List<String[]> packs = Apps.packs(a);
+                  String[] names = new String[packs.size() + 1];
+                  names[0] = "آیکون‌های اصلی";
+                  for (int i = 0; i < packs.size(); i++) names[i + 1] = packs.get(i)[0];
+                  Ui.choose(a, packs.isEmpty() ? "آیکون‌پکی نصب نیست" : "آیکون‌پک", names, which -> {
+                      a.prefs.edit().putString("pack", which == 0 ? "" : packs.get(which - 1)[1]).apply();
+                      a.recreate();
+                  });
+              }
+
+              private static void hiddenMenu(MainActivity a) {
+                  boolean locked = a.prefs.getBoolean("lockHidden", false);
+                  String[] items = {"دیدن برنامه‌های مخفی",
+                          locked ? "برداشتن قفل اثر انگشت" : "گذاشتن قفل اثر انگشت"};
+                  Ui.choose(a, "برنامه‌های مخفی", items, which -> {
+                      if (which == 0) {
+                          if (locked) a.unlock(() -> hiddenList(a));
+                          else hiddenList(a);
+                      } else if (locked) {
+                          a.unlock(() -> a.prefs.edit().putBoolean("lockHidden", false).apply());
+                      } else {
+                          KeyguardManager keyguard =
+                                  (KeyguardManager) a.getSystemService(Context.KEYGUARD_SERVICE);
+                          if (keyguard.isDeviceSecure()) {
+                              a.prefs.edit().putBoolean("lockHidden", true).apply();
+                              Ui.toast(a, "قفل شد");
+                          } else {
+                              Ui.toast(a, "اول برای گوشی قفل صفحه بگذارید");
+                          }
+                      }
+                  });
+              }
+
+              private static void hiddenList(MainActivity a) {
+                  List<Apps.App> list = new ArrayList<>();
+                  for (Apps.App app : a.apps.all) {
+                      if (a.hidden(app)) list.add(app);
+                  }
+                  if (list.isEmpty()) {
+                      Ui.toast(a, "برنامه مخفی ندارید");
+                      return;
+                  }
+                  String[] names = new String[list.size()];
+                  for (int i = 0; i < names.length; i++) names[i] = list.get(i).label;
+                  Ui.choose(a, "برنامه‌های مخفی", names, which -> {
+                      Apps.App app = list.get(which);
+                      Ui.choose(a, app.label, new String[]{"باز کردن", "از مخفی درآوردن"}, action -> {
+                          if (action == 0) {
+                              a.launch(app);
+                          } else {
+                              a.prefs.edit().remove("hidden:" + app.id).apply();
+                              a.refresh();
+                          }
+                      });
+                  });
+              }
+
+              private static void focus(MainActivity a) {
+                  boolean active = a.prefs.getLong("focusUntil", 0) > System.currentTimeMillis();
+                  if (active) {
+                      Ui.toast(a, "تا پایان زمان تمرکز تغییر نمی‌کند");
+                      return;
+                  }
+                  String[] items = {"انتخاب برنامه‌های محدود", "شروع ۲۵ دقیقه", "شروع ۱ ساعت", "شروع ۲ ساعت"};
+                  Ui.choose(a, "حالت تمرکز", items, which -> {
+                      if (which == 0) {
+                          blockList(a);
+                      } else {
+                          int minutes = which == 1 ? 25 : which == 2 ? 60 : 120;
+                          a.prefs.edit().putLong("focusUntil",
+                                  System.currentTimeMillis() + minutes * 60000L).apply();
+                          a.recreate();
+                      }
+                  });
+              }
+
+              private static void blockList(MainActivity a) {
+                  List<Apps.App> list = new ArrayList<>(a.apps.all);
+                  list.removeIf(a::hidden);
+                  String[] names = new String[list.size()];
+                  for (int i = 0; i < names.length; i++) {
+                      boolean on = a.prefs.getBoolean("block:" + list.get(i).id, false);
+                      names[i] = (on ? "✅ " : "⬜ ") + list.get(i).label;
+                  }
+                  Ui.choose(a, "برای انتخاب بزنید", names, which -> {
+                      String key = "block:" + list.get(which).id;
+                      a.prefs.edit().putBoolean(key, !a.prefs.getBoolean(key, false)).apply();
+                      blockList(a);
+                  });
+              }
+
+              private static void option(MainActivity a, String key, String[] names, int... values) {
+                  Ui.choose(a, "انتخاب کنید", names, which -> {
+                      a.prefs.edit().putInt(key, values[which]).apply();
+                      a.recreate();
+                  });
+              }
+
+              private static void flip(MainActivity a, String key, boolean fallback) {
+                  a.prefs.edit().putBoolean(key, !a.prefs.getBoolean(key, fallback)).apply();
+                  a.recreate();
+              }
+          }
+          EOF_FILE
+          mkdir -p "app/src/main/java/ir/khoshdast/launcher"
+          cat > "app/src/main/java/ir/khoshdast/launcher/Store.java" <<'EOF_FILE'
+          package ir.khoshdast.launcher;
+
+          import android.content.ContentResolver;
+          import android.content.SharedPreferences;
+          import android.net.Uri;
+
+          import org.json.JSONArray;
+          import org.json.JSONException;
+          import org.json.JSONObject;
+
+          import java.io.ByteArrayOutputStream;
+          import java.io.IOException;
+          import java.io.InputStream;
+          import java.io.OutputStream;
+          import java.util.Iterator;
+          import java.util.Map;
+
+          // Saving the home layout, and backup / restore of all settings
+          final class Store {
+
+              private Store() {}
+
+              static void saveGrid(SharedPreferences prefs, Grid grid) {
+                  JSONArray array = new JSONArray();
+                  try {
+                      for (Grid.Item i : grid.items) {
+                          JSONObject o = new JSONObject();
+                          o.put("t", i.type).put("p", i.page).put("x", i.x).put("y", i.y)
+                                  .put("w", i.w).put("h", i.h).put("id", i.widgetId).put("r", i.ref)
+                                  .put("a", new JSONArray(i.apps));
+                          array.put(o);
+                      }
+                  } catch (JSONException e) {
+                      return;
+                  }
+                  prefs.edit().putString("items", array.toString())
+                          .putInt("gridCols", grid.cols).putInt("gridRows", grid.rows).apply();
+              }
+
+              static Grid loadGrid(SharedPreferences prefs, int cols, int rows) {
+                  Grid grid = new Grid(prefs.getInt("gridCols", cols), prefs.getInt("gridRows", rows));
+                  try {
+                      JSONArray array = new JSONArray(prefs.getString("items", "[]"));
+                      for (int n = 0; n < array.length(); n++) {
+                          JSONObject o = array.getJSONObject(n);
+                          Grid.Item i = new Grid.Item();
+                          i.type = o.getInt("t");
+                          i.page = o.getInt("p");
+                          i.x = o.getInt("x");
+                          i.y = o.getInt("y");
+                          i.w = o.getInt("w");
+                          i.h = o.getInt("h");
+                          i.widgetId = o.getInt("id");
+                          i.ref = o.getString("r");
+                          JSONArray apps = o.getJSONArray("a");
+                          for (int k = 0; k < apps.length(); k++) i.apps.add(apps.getString(k));
+                          grid.items.add(i);
+                      }
+                  } catch (JSONException e) {
+                      grid.items.clear();
+                  }
+                  if (grid.cols != cols || grid.rows != rows) grid.resizeGrid(cols, rows);
+                  return grid;
+              }
+
+              static boolean backup(SharedPreferences prefs, ContentResolver resolver, Uri uri) {
+                  try (OutputStream out = resolver.openOutputStream(uri, "wt")) {
+                      JSONObject all = new JSONObject();
+                      for (Map.Entry<String, ?> e : prefs.getAll().entrySet()) {
+                          all.put(e.getKey(), e.getValue());
+                      }
+                      out.write(all.toString().getBytes("UTF-8"));
+                      return true;
+                  } catch (IOException | JSONException | RuntimeException e) {
+                      return false;
+                  }
+              }
+
+              static boolean restore(SharedPreferences prefs, ContentResolver resolver, Uri uri) {
+                  try (InputStream in = resolver.openInputStream(uri)) {
+                      ByteArrayOutputStream bytes = new ByteArrayOutputStream();
+                      byte[] buffer = new byte[4096];
+                      int n;
+                      while ((n = in.read(buffer)) > 0) {
+                          bytes.write(buffer, 0, n);
+                          if (bytes.size() > 1_000_000) return false;
+                      }
+                      JSONObject all = new JSONObject(bytes.toString("UTF-8"));
+                      if (!all.has("items")) return false;
+                      SharedPreferences.Editor edit = prefs.edit().clear();
+                      for (Iterator<String> keys = all.keys(); keys.hasNext(); ) {
+                          String key = keys.next();
+                          Object value = all.get(key);
+                          if (value instanceof Boolean) edit.putBoolean(key, (Boolean) value);
+                          else if (value instanceof Integer) edit.putInt(key, (Integer) value);
+                          else if (value instanceof Long) edit.putLong(key, (Long) value);
+                          else edit.putString(key, value.toString());
+                      }
+                      // "focusUntil" is a time stamp and must stay a long
+                      edit.remove("focusUntil");
+                      edit.apply();
+                      return true;
+                  } catch (IOException | JSONException | RuntimeException e) {
+                      return false;
+                  }
+              }
+          }
+          EOF_FILE
+          mkdir -p "app/src/main/java/ir/khoshdast/launcher"
+          cat > "app/src/main/java/ir/khoshdast/launcher/Ui.java" <<'EOF_FILE'
+          package ir.khoshdast.launcher;
+
+          import android.app.AlertDialog;
+          import android.content.Context;
+          import android.content.Intent;
+          import android.content.res.Configuration;
+          import android.graphics.Color;
+          import android.graphics.drawable.GradientDrawable;
+          import android.widget.EditText;
+          import android.widget.LinearLayout;
+          import android.widget.TextView;
+          import android.widget.Toast;
+          import android.view.Gravity;
+
+          // Small shared helpers and theme colors
+          final class Ui {
+
+              static final int[] ACCENTS =
+                      {0xFF00897B, 0xFF1E88E5, 0xFF8E24AA, 0xFFE53935, 0xFFFB8C00, 0xFF546E7A};
+
+              static boolean light;
+
+              interface Choice {
+                  void pick(int which);
+              }
+
+              interface Answer {
+                  void give(String text);
+              }
+
+              private Ui() {}
+
+              // mode: 0 follows the phone, 1 dark, 2 light
+              static void theme(Context c, int mode) {
+                  int night = c.getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK;
+                  light = mode == 2 || (mode == 0 && night == Configuration.UI_MODE_NIGHT_NO);
+              }
+
+              static int text() {
+                  return light ? 0xFF111111 : Color.WHITE;
+              }
+
+              static int chip() {
+                  return light ? 0xAAFFFFFF : 0x66000000;
+              }
+
+              static int sheet(int alpha) {
+                  return light ? Color.argb(alpha, 245, 246, 248) : Color.argb(alpha, 15, 18, 22);
+              }
+
+              static int dp(Context c, int value) {
+                  return Math.round(value * c.getResources().getDisplayMetrics().density);
+              }
+
+              static TextView label(Context c, String text, int size) {
+                  TextView view = new TextView(c);
+                  view.setText(text);
+                  style(view, size);
+                  return view;
+              }
+
+              static void style(TextView view, int size) {
+                  view.setTextSize(size);
+                  view.setTextColor(text());
+                  view.setGravity(Gravity.CENTER);
+                  view.setShadowLayer(5, 0, 1, light ? Color.WHITE : Color.BLACK);
+              }
+
+              static LinearLayout column(Context c) {
+                  LinearLayout layout = new LinearLayout(c);
+                  layout.setOrientation(LinearLayout.VERTICAL);
+                  return layout;
+              }
+
+              static GradientDrawable box(Context c, int color, int radius) {
+                  GradientDrawable shape = new GradientDrawable();
+                  shape.setColor(color);
+                  shape.setCornerRadius(dp(c, radius));
+                  return shape;
+              }
+
+              static void choose(Context c, String title, String[] items, Choice choice) {
+                  new AlertDialog.Builder(c)
+                          .setTitle(title)
+                          .setItems(items, (dialog, which) -> choice.pick(which))
+                          .show();
+              }
+
+              static void ask(Context c, String title, String current, Answer answer) {
+                  EditText input = new EditText(c);
+                  input.setText(current);
+                  new AlertDialog.Builder(c)
+                          .setTitle(title)
+                          .setView(input)
+                          .setPositiveButton("ذخیره",
+                                  (dialog, which) -> answer.give(input.getText().toString().trim()))
+                          .setNegativeButton("لغو", null)
+                          .show();
+              }
+
+              static void toast(Context c, String text) {
+                  Toast.makeText(c, text, Toast.LENGTH_SHORT).show();
+              }
+
+              static void open(Context c, Intent intent) {
+                  try {
+                      c.startActivity(intent);
+                  } catch (Exception e) {
+                      toast(c, "این گزینه روی گوشی شما در دسترس نیست");
+                  }
+              }
+          }
+          EOF_FILE
+          mkdir -p "app/src/main/java/ir/khoshdast/launcher"
+          cat > "app/src/main/java/ir/khoshdast/launcher/Weather.java" <<'EOF_FILE'
+          package ir.khoshdast.launcher;
+
+          import android.content.SharedPreferences;
+          import android.net.Uri;
+
+          import org.json.JSONObject;
+
+          import java.io.ByteArrayOutputStream;
+          import java.io.InputStream;
+          import java.net.HttpURLConnection;
+          import java.net.URL;
+
+          // Weather from open-meteo.com, refreshed at most every 30 minutes
+          final class Weather {
+
+              private static boolean busy;
+
+              private Weather() {}
+
+              static void refresh(SharedPreferences prefs, Runnable done) {
+                  String city = prefs.getString("city", "");
+                  long age = System.currentTimeMillis() - prefs.getLong("weatherTime", 0);
+                  if (city.isEmpty() || busy || age < 30 * 60 * 1000) return;
+                  busy = true;
+                  new Thread(() -> {
+                      try {
+                          JSONObject place = get("https://geocoding-api.open-meteo.com/v1/search?count=1&language=fa&name="
+                                  + Uri.encode(city)).getJSONArray("results").getJSONObject(0);
+                          JSONObject now = get("https://api.open-meteo.com/v1/forecast?latitude="
+                                  + place.getDouble("latitude") + "&longitude=" + place.getDouble("longitude")
+                                  + "&current=temperature_2m,weather_code").getJSONObject("current");
+                          String text = icon(now.getInt("weather_code")) + " "
+                                  + Math.round(now.getDouble("temperature_2m")) + "° " + city;
+                          prefs.edit().putString("weather", text)
+                                  .putLong("weatherTime", System.currentTimeMillis()).apply();
+                          done.run();
+                      } catch (Exception e) {
+                          // no network or unknown city: keep the last value
+                      } finally {
+                          busy = false;
+                      }
+                  }).start();
+              }
+
+              private static JSONObject get(String address) throws Exception {
+                  HttpURLConnection connection = (HttpURLConnection) new URL(address).openConnection();
+                  connection.setConnectTimeout(8000);
+                  connection.setReadTimeout(8000);
+                  try (InputStream in = connection.getInputStream()) {
+                      ByteArrayOutputStream bytes = new ByteArrayOutputStream();
+                      byte[] buffer = new byte[4096];
+                      int n;
+                      while ((n = in.read(buffer)) > 0) bytes.write(buffer, 0, n);
+                      return new JSONObject(bytes.toString("UTF-8"));
+                  } finally {
+                      connection.disconnect();
+                  }
+              }
+
+              private static String icon(int code) {
+                  if (code == 0) return "☀";
+                  if (code <= 3) return "⛅";
+                  if (code <= 48) return "🌫";
+                  if (code <= 67 || (code >= 80 && code <= 82)) return "🌧";
+                  if (code <= 77 || code == 85 || code == 86) return "❄";
+                  return "⛈";
+              }
+          }
+          EOF_FILE
+          mkdir -p "app/src/main/java/ir/khoshdast/launcher"
+          cat > "app/src/main/java/ir/khoshdast/launcher/WidgetHost.java" <<'EOF_FILE'
+          package ir.khoshdast.launcher;
+
+          import android.appwidget.AppWidgetHost;
+          import android.appwidget.AppWidgetHostView;
+          import android.appwidget.AppWidgetProviderInfo;
+          import android.content.Context;
+          import android.view.MotionEvent;
+          import android.view.ViewConfiguration;
+
+          // Widgets swallow touches, so long press has to be detected by the host view
+          final class WidgetHost extends AppWidgetHost {
+
+              WidgetHost(Context context) {
+                  super(context, 1024);
+              }
+
+              @Override
+              protected AppWidgetHostView onCreateView(Context context, int id, AppWidgetProviderInfo info) {
+                  return new Holder(context);
+              }
+
+              private static final class Holder extends AppWidgetHostView {
+                  private float x, y;
+                  private boolean held;
+                  private final Runnable hold = () -> {
+                      held = true;
+                      performLongClick();
+                  };
+
+                  Holder(Context context) {
+                      super(context);
+                  }
+
+                  private void track(MotionEvent e) {
+                      int action = e.getActionMasked();
+                      if (action == MotionEvent.ACTION_DOWN) {
+                          held = false;
+                          x = e.getX();
+                          y = e.getY();
+                          removeCallbacks(hold);
+                          postDelayed(hold, ViewConfiguration.getLongPressTimeout());
+                      } else if (action == MotionEvent.ACTION_UP || action == MotionEvent.ACTION_CANCEL) {
+                          removeCallbacks(hold);
+                      } else if (action == MotionEvent.ACTION_MOVE) {
+                          int slop = ViewConfiguration.get(getContext()).getScaledTouchSlop();
+                          if (Math.abs(e.getX() - x) > slop || Math.abs(e.getY() - y) > slop) {
+                              removeCallbacks(hold);
+                          }
+                      }
+                  }
+
+                  @Override
+                  public boolean onInterceptTouchEvent(MotionEvent e) {
+                      track(e);
+                      return held;
+                  }
+
+                  @Override
+                  public boolean onTouchEvent(MotionEvent e) {
+                      track(e);
+                      return true;
+                  }
+
+                  @Override
+                  public void cancelLongPress() {
+                      super.cancelLongPress();
+                      removeCallbacks(hold);
+                  }
+              }
+          }
+          EOF_FILE
+          mkdir -p "app/src/main/res/drawable"
+          cat > "app/src/main/res/drawable/icon.xml" <<'EOF_FILE'
+          <vector xmlns:android="http://schemas.android.com/apk/res/android"
+              android:width="48dp" android:height="48dp"
+              android:viewportWidth="48" android:viewportHeight="48">
+              <path android:fillColor="#00897B" android:pathData="M24,2a22,22 0 1,0 0.1,0z" />
+              <path android:fillColor="#FFFFFF" android:pathData="M14,14h8v8h-8zM26,14h8v8h-8zM14,26h8v8h-8zM26,26h8v8h-8z" />
+          </vector>
+          EOF_FILE
+          mkdir -p "app/src/main/res/values"
+          cat > "app/src/main/res/values/styles.xml" <<'EOF_FILE'
+          <resources>
+              <style name="Home" parent="android:Theme.DeviceDefault.NoActionBar">
+                  <item name="android:windowShowWallpaper">true</item>
+                  <item name="android:windowBackground">@android:color/transparent</item>
+                  <item name="android:statusBarColor">@android:color/transparent</item>
+                  <item name="android:navigationBarColor">@android:color/transparent</item>
+              </style>
+          </resources>
+          EOF_FILE
+          mkdir -p "app/src/main/res/xml"
+          cat > "app/src/main/res/xml/lock.xml" <<'EOF_FILE'
+          <accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+              android:accessibilityEventTypes="typeWindowStateChanged"
+              android:accessibilityFeedbackType="feedbackGeneric"
+              android:canRetrieveWindowContent="false" />
+          EOF_FILE
+          mkdir -p "."
+          cat > "settings.gradle" <<'EOF_FILE'
+          pluginManagement {
+              repositories { google(); mavenCentral(); gradlePluginPortal() }
+          }
+          dependencyResolutionManagement {
+              repositories { google(); mavenCentral() }
+          }
+          rootProject.name = "launcher"
+          include ':app'
+          EOF_FILE
+          echo "MIIJ7gIBAzCCCZgGCSqGSIb3DQEHAaCCCYkEggmFMIIJgTCCBagGCSqGSIb3DQEHAaCCBZkEggWVMIIFkTCCBY0GCyqGSIb3DQEMCgECoIIFQDCCBTwwZgYJKoZIhvcNAQUNMFkwOAYJKoZIhvcNAQUMMCsEFKZgDjdiN3kjI1I8Rtm7zBajXhQiAgInEAIBIDAMBggqhkiG9w0CCQUAMB0GCWCGSAFlAwQBKgQQgvYL/DjQ2eR7Uai/QR3LiQSCBNBB0MJyuK3GwZxgMyGJj8MypmvznPCB0DgBPF0I9Uv5PVSDc2E/WOeqyHoz6HiA9C858atyhHIs3HdG+mB6DXo4g6V1PVj2VhDAMM9RmEaW5/5aW9M9AYRZzSb8UHqvFQRdukxrQEJjaIbxQL0GUYZW+EeyBkNRdrZwqmJWyEqlCFzu/O3Ckhq8MAA9saKbBcLjtYK9SKtkkE8DbCWFi6+XMDRKGjSFWL1W+fAhkEPrgKQfI8QpGTckDvtIBJ5SP9p760cgY/+pA9NUFQc6OcyBP0Eii4jbLs+0rQvCdb75ryUPIHlAyWXxR6abu/BX0dhDXTDkVfEaZQ1BYybSPwJvSMtMZFgfjal/kzwNqjNqIzR11poPRuzkXMrFWb87TqbBxDCKctxRlnVtwebsjK4E2qPYcU9oo4cgms/hZU+gg1OYM+uS8tEPSrbqqWzDK0cROt2R5yn34APppxN9cakYeKA2xRNAxvXUt6F9Qo1g+gFUXYwr6v9S/6/aPAFO0a9Irsdw545bLSs0Csmu5YHj6fVr2/juIt8fwFJUinNZ7CHG+cxueb3WHUJWAqeEqWCevFL2R9D5o5WXmfa2bBEG/YPEfHkMPzstVd/yuJ5cQVuzTxXEaGAPan/CfRkJVy4XiMR5cSrSYjnv8L0rDZln8Lfvd1ue69VYm1pC/CNpVzKsjDxbYMS8rXkBTd+B5iNRCkQ+WoOiY1sNgtYv6wD/RktWX1ZWfuo43R8ICc1RXFSdSuY66xZMim+qFbi35BDkGuLXi5pVqpeNWIknccMziA0RjJlWQvwq7QOzOaUYm4gxkUquJ/yuR73a5cyVusP1Kc8HBVM+Efc2NUyFW8V9yWrGDXXvHPJPvnkiNKmG/7xUjlc5ij6qdYMShV56V59CPjlap0yrHGJGSvLU7TbygwK/HgYZGp1QqZYNpQXdDDxwUPVYGnbMbh6OjrYt7O35D5lEkpgKG6ciuiVKAwxRP6uYHPC09GDNd0AYfRIkGDpVj00F+4+i8QyJf03I/lDvvgx3kCISgscvoN3zHMPnXX2bln9E9khWpn2MmlgBFDmvsiBl9qR5oe0f5+4+B8fb8uGTzkpNNLiPylhsFGvgpJJ+7uObausGQAPI3NDw1wgi6WGtGjgMYG2b5O/aNZ8lWCwL3LOZMgXlMgsG5JPYFXK9BZfpfUJXs33O7ZORd1ZlVBqPnQUKgO18LpbqYM5MRzLRNHrYAtXrfBUDzbmwse63YKjAqEZ2LhVo+SCm7bkuooLFyqBZJITeJvZR3uyqZRTO4wgncJlUidMaDhs8KMQ6+kCEh/kyeIWdPn9v3h6pwdAopz6C8iie35quWOD99m/Yu9EuaHA8ZSDUw2bxHrP2dAywK0yblrE4mqgaZHhQV7gTHPvCzeDOuyFp+h1T+4kfXx9KrBOhglSgTRZXmx2tc3PIxI2J2msev76ROle1u2d76IVFXBdgmRONr6qsHduoutP04PFgEKvQ2xeR83AiyOaPdso7wUNQtkkTsyRWv1c1Hc4a7inB+RrrGYirTRIOA+jZJ2kOWO5Ll4UqjnFeBmWDKBAL+7I/kxgh7DwGnmByvpa0fTuVl5DqlR0zrNUToKBPKlfcvR5vXbLvfxNakPiOypSs334UU8JtYTE6MBUGCSqGSIb3DQEJFDEIHgYAawBlAHkwIQYJKoZIhvcNAQkVMRQEElRpbWUgMTc5NzI0NDE0MzU1NjCCA9EGCSqGSIb3DQEHBqCCA8IwggO+AgEAMIIDtwYJKoZIhvcNAQcBMGYGCSqGSIb3DQEFDTBZMDgGCSqGSIb3DQEFDDArBBR7XBCGaln1XkWd/SVvvUTvh5pFQAICJxACASAwDAYIKoZIhvcNAgkFADAdBglghkgBZQMEASoEEHhIoPXKKEFmdOJX0Kkm4Z2AggNAezP0tYwcyfeJ2Aje9A/lbNtlS7ArGbYqwAeK+O+FMDC6XxgkVgTsg8zAxkapt00kHvW6YuXg6aRJrdddd11rBEJNc3AndA1s43ITplvYmRTIsjYp5im2nsmUFAz00YC4vqn9CT1uwnjcYRcpFDgjjPlR4DdMvE9VutKuD2QgC6wtpPPcHPBZ3ygXeBd5WuRwqK7OJ50k+nippP6t7/dl3bdUCPru7RsQIl/mxikhEA4ryYeOnSLWH58TPNgwW6Q8a41jkFSytsyUSBLyGmoQcCIqm0RH5is4u3SYy9mN3vAGrbSGs/q7zwPvRhJ3KYIOp8fAfC4agcjd7d0eiiv/76jzKN/EjInuxELtjXWsEi06XhlxYVnC00eSTO2LkBAdFiCbEqPHjsa5XeTCAw16ElSrhPUmrjrLnvWmDX8XrYo29hrKpbgS92nPu+UugslIH3sXoQI65es5v5zy3DkpZbWLEvildaTXlmQyRo1DPdEdr6MnXM+hC3WO9YbTxMEhBum0hx2Q5FodOQH2MXftGyal1S2E6e4ytEu6P645q1gxSXFp2c21jiKwzhk2O99BUeWJbK/xKkxM0KxB0TNM41e529rT4x7tPlfJpV8S+l5Yt3SJ0UiXWNHdErbKt2ep/34hsS0tjHc1z2yjq37O89TTjwQ42XRUNkRmxkMa4CmFcnGa7ElfZoSf5nk4H3m4zPpG6esJ13b0JIiHGA+qktMtf+dnt2aK2w90TIUoWYMLcapShBcwAaUApfwLV66xZFd2IdDh7q2uarjPueqnLH6Jx9kkte5aRBDJijEr3s9sAt6DK/rJVyhU5QixoV/58G9vCpcIkIJea7okHFXF2aENfaVwBoJdCcVTnKu8oNlSXJcmZy0yRyZbgdcyzy/WUqv1lxyBMae786NysYo/t/My1jFeLHIj6ZghF2BI28bGQfsEIOCzc6izHRSO3ib02r4+paSGTU/hSkvxRgaWdQPC6eM35jFZusADFmN1rwKsOs4gkTwJaIW5SfRYVB7KLHqm/mgR7X6SIhDhTJiFthUCekv5BVmzeoL0BBGPnjCOqkjxc8WP+umlJ/ChkdEklWNfzF5ji/gkRoDzvVwF+jBNMDEwDQYJYIZIAWUDBAIBBQAEILN7kxaEC6iAlXmXRyHK3/NRPq/52lP/klx4hz6lH6BBBBS1vYeOE5s+ak/OvreOsiKzqbyrrgICJxA=" | base64 -d > app.keystore
 
       - name: Build
         run: gradle assembleDebug --no-daemon
